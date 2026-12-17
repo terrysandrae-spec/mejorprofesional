@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi mejor año profesional</title>
+<meta name="claude:search" content="Guía web interactiva y autoguiada para titulados, egresados sin título y profesionales que quieren diseñar su mejor año profesional con el método RUTA (Reconoce, Ubica, Transforma, Acciona y Avanza): celebrar el título, traducir lo aprendido en la tesis a frases de CV, rueda de la vida profesional, comparar caminos (trabajo, crecer, maestría, cambio de área, emprender), 3 metas medibles, hitos, plan mensual, semanal y diario, hábitos profesionales, tablero de avance, plan B y un plan de una página para imprimir. Ejemplo resuelto de Diego. Estilo app, turquesa y dorado, letras redondeadas.">
+<meta name="description" content="Diséñalo en 4 pasos y hazlo realidad. Basado en el método RUTA.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mi mejor año profesional">
+<meta property="og:description" content="Diséñalo en 4 pasos y hazlo realidad. Basado en el método RUTA.">
+<!-- Portada al compartir el link (WhatsApp, Facebook, Instagram, TikTok). Sube portada.png junto a este archivo y reemplaza TU-DOMINIO.com por tu dominio real (4 veces). -->
+<meta property="og:image" content="https://TU-DOMINIO.com/portada.png">
+<meta property="og:image:secure_url" content="https://TU-DOMINIO.com/portada.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Guía Mi mejor año profesional: mapa con las estaciones Reconoce, Ubica, Transforma y Acciona">
+<meta property="og:url" content="https://TU-DOMINIO.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://TU-DOMINIO.com/portada.png">
+<link rel="icon" href="portada.png">
+<link rel="artifact-thumbnail" href="portada.png">
+<meta property="og:site_name" content="Revoluciona con Sandra">
+<meta property="og:locale" content="es_PE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cercana y profesional, como una mentora que planifica proyectos; apta para hombres y mujeres
+   IDEA: el título es el punto de partida; un cuaderno de ruta de 4 estaciones hacia el mejor año profesional
+   PICTURE: portada con el camino que sale del birrete y llega a "¡Mi mejor año!"; en cada pantalla el ejercicio vivo es la imagen
+   COLOUR and TYPE: crema, turquesa dominante, dorado de acento, navy en texto; Baloo 2 + Nunito, Caveat para notas y firma
+   LAYOUT: una columna tipo app, barra superior con R-U-T-A, una pantalla por ejercicio, navegación abajo */
+:root{color-scheme:light;--bg:#FFF8E7;--card:#fff;--ink:#16324F;--soft:#4d6680;--tq:#1B9C9C;--tq2:#E3F4F3;--tqd:#137474;--gd:#F5A623;--gd2:#FDEFD3;--gdd:#c9830f;--line:#e9dfc8}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btn,.chip,.pill,summary{font-family:"Baloo 2",Nunito,sans-serif}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
+p{margin:0 0 10px}
+.wrap{max-width:620px;margin:0 auto;padding:18px 18px 34px;position:relative;z-index:1}
+.hand{font-family:Caveat,cursive;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.blobs{position:fixed;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.blobs i{position:absolute;border-radius:50%;filter:blur(40px);opacity:.4;animation:fl 18s ease-in-out infinite alternate}
+.blobs i:nth-child(1){width:320px;height:320px;background:#bfe7e4;top:-100px;left:-120px}
+.blobs i:nth-child(2){width:260px;height:260px;background:#fde3ad;bottom:-90px;right:-100px;animation-delay:-7s}
+@keyframes fl{to{transform:translate(30px,40px) scale(1.12)}}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,248,231,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:620px;margin:0 auto;padding:8px 14px;display:flex;align-items:center;gap:8px}
+.ib{flex:none;width:44px;height:44px;border-radius:14px;border:2px solid var(--line);background:#fff;font-size:19px;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.ib:focus-visible,.dot:focus-visible{outline:3px solid var(--gd);outline-offset:2px}
+.road{flex:1;display:flex;align-items:center;justify-content:center;gap:4px}
+.dot{width:36px;height:36px;flex:none;border-radius:50%;display:grid;place-items:center;font:800 16px "Baloo 2";background:#fff;color:var(--soft);border:2px solid var(--line);cursor:pointer;transition:.25s}
+.dot.done{background:var(--tq);color:#fff;border-color:var(--tq)}
+.dot.now{background:var(--gd);color:#16324F;border-color:var(--gd);box-shadow:0 0 0 4px rgba(245,166,35,.25)}
+.seg{width:clamp(10px,5vw,30px);height:4px;border-radius:4px;background:repeating-linear-gradient(90deg,var(--line) 0 5px,transparent 5px 9px)}
+.seg.done{background:var(--tq)}
+.prog{height:4px;background:var(--line)}
+.prog b{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--tq),var(--gd));transition:width .4s}
+
+.drawer{position:fixed;inset:0;z-index:40;display:none}
+.drawer.on{display:block}
+.drawer .sh{position:absolute;inset:0;background:rgba(22,50,79,.35)}
+.drawer .pn{position:absolute;top:0;right:0;bottom:0;width:min(360px,88vw);background:var(--bg);overflow:auto;padding:18px 16px 30px;box-shadow:-10px 0 30px rgba(0,0,0,.15);animation:sl .25s ease}
+@keyframes sl{from{transform:translateX(40px);opacity:0}}
+.pn h3{font-size:22px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.pn h4{font:800 14px Nunito;color:var(--tq);margin:16px 0 6px}
+.pn button.li{display:flex;gap:10px;width:100%;text-align:left;background:none;border:0;border-radius:12px;padding:9px 10px;font:600 15px Nunito;color:var(--ink);cursor:pointer;min-height:42px;align-items:center}
+.pn button.li.cur{background:var(--tq2);font-weight:800}
+.pn button.li i{font-style:normal;width:22px;height:22px;flex:none;border-radius:50%;background:#fff;border:2px solid var(--line);font-size:11px;display:grid;place-items:center}
+.pn button.li.seen i{background:var(--tq);border-color:var(--tq);color:#fff}
+
+.page{animation:in .4s ease}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.kick{display:inline-flex;align-items:center;gap:8px;font:800 14px Nunito;color:var(--tq);background:var(--tq2);border-radius:99px;padding:4px 12px 4px 4px;margin:6px 0 10px}
+.kick b{width:24px;height:24px;border-radius:50%;background:var(--tq);color:#fff;display:grid;place-items:center;font:800 13px "Baloo 2"}
+.page h2{font-size:clamp(28px,7vw,38px);font-weight:800;margin-bottom:10px}
+.page h3{font-size:20px;font-weight:700;margin:18px 0 8px}
+.lead{color:var(--soft);font-weight:600;font-size:17.5px}
+.card{background:var(--card);border-radius:24px;padding:18px;box-shadow:0 8px 24px rgba(22,50,79,.07);margin:16px 0}
+.card>h3:first-child{margin-top:0}
+ul.ck{list-style:none;padding:0;margin:8px 0;display:grid;gap:8px}
+ul.ck li{display:flex;gap:10px}
+ul.ck li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--tq2);color:var(--tq);display:grid;place-items:center;font-weight:800;font-size:14px;margin-top:2px}
+.tip{display:flex;gap:12px;background:var(--gd2);border-radius:20px;padding:14px 16px;margin:16px 0}
+.tip .ic{width:40px;height:40px;flex:none;border-radius:50%;background:var(--gd);display:grid;place-items:center;font-size:20px}
+.tip b{display:block;font:700 17px "Baloo 2"}
+.tip p{font-size:15.5px;margin:2px 0 0}
+.quote{position:relative;background:var(--tq);color:#fff;border-radius:24px;padding:40px 22px 20px;margin:16px 0;font:700 clamp(20px,5vw,24px)/1.3 "Baloo 2"}
+.quote::before{content:"“";position:absolute;top:2px;left:20px;font:800 60px/1 "Baloo 2";color:var(--gd)}
+.quote small{display:block;font:700 14px Nunito;opacity:.85;margin-top:8px}
+details.ex{background:#fff;border:2px dashed var(--gd);border-radius:20px;margin:14px 0;overflow:hidden}
+details.ex summary{cursor:pointer;list-style:none;padding:12px 16px;font-size:17px;font-weight:700;display:flex;align-items:center;gap:10px;min-height:48px}
+details.ex summary::-webkit-details-marker{display:none}
+details.ex summary::after{content:"＋";margin-left:auto;color:var(--gdd);font-size:20px}
+details.ex[open] summary::after{content:"－"}
+details.ex summary span{width:34px;height:34px;border-radius:50%;background:var(--gd2);display:grid;place-items:center;flex:none}
+details.ex .body{padding:0 16px 14px;font-size:15.5px}
+details.ex .body p{margin-bottom:8px}
+.exn{font-family:Caveat,cursive;font-size:21px;color:var(--tqd);line-height:1.3}
+
+label.q,.ql{display:block;font:700 18px/1.3 "Baloo 2";margin:16px 0 8px}
+.hint{display:block;font:600 14.5px Nunito;color:var(--soft);margin-top:2px}
+input[type=text],input[type=date],input[type=number],textarea,select{width:100%;font:16px Nunito,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px;outline:none;transition:.2s}
+textarea{min-height:92px;resize:vertical}
+input:focus,textarea:focus,select:focus{border-color:var(--tq);box-shadow:0 0 0 4px rgba(27,156,156,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:99px;padding:8px 14px;min-height:44px;font-size:15.5px;font-weight:600;cursor:pointer;transition:.18s}
+.chip.on{background:var(--tq);border-color:var(--tq);color:#fff}
+.chip:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--gd);outline-offset:3px}
+.cb{display:flex;gap:12px;align-items:flex-start;background:#fff;border:2px solid var(--line);border-radius:16px;padding:11px 14px;cursor:pointer;font-weight:600;font-size:15.5px;margin-bottom:8px;min-height:48px}
+.cb input{width:22px;height:22px;flex:none;accent-color:var(--tq);margin:1px 0 0}
+.cb:has(input:checked){border-color:var(--tq);background:var(--tq2)}
+.rows{display:grid;gap:10px}
+.row{display:grid;gap:8px;background:#fdfaf2;border:1px solid var(--line);border-radius:18px;padding:12px}
+.row .lab{font:700 16px "Baloo 2";color:var(--tq)}
+.row .cl{font:700 13px Nunito;color:var(--soft);margin-bottom:-4px}
+@media(min-width:560px){.row.g2{grid-template-columns:repeat(var(--n),minmax(0,1fr))}.row.g2 .lab{grid-column:1/-1}}
+.add{background:none;border:2px dashed var(--tq);color:var(--tq);border-radius:14px;padding:10px;font:700 15px Nunito;cursor:pointer;min-height:44px}
+.calc{display:flex;align-items:center;gap:14px;background:var(--gd2);border-radius:18px;padding:12px 16px;margin-top:12px;font-weight:700}
+.calc strong{font:800 34px/1 "Baloo 2";color:var(--gdd);flex:none}
+.warn{background:#fff4e0;border-left:5px solid var(--gd);border-radius:12px;padding:10px 14px;font-weight:700;font-size:15px;margin-top:10px}
+.cols2{display:grid;gap:12px}
+@media(min-width:560px){.cols2{grid-template-columns:1fr 1fr}}
+.pa{border-radius:20px;padding:14px;background:#f3efe6}
+.pbx{border-radius:20px;padding:14px;background:var(--tq2)}
+.pa,.pbx{text-align:center}
+.pa b,.pbx b{font:800 20px "Baloo 2";display:block}
+.pa p,.pbx p{margin:2px 0 0}
+
+.cover{text-align:center;padding-top:10px}
+.big{width:110px;height:110px;margin:10px auto 14px;border-radius:34px;background:var(--tq);color:#fff;display:grid;place-items:center;font:800 64px "Baloo 2";box-shadow:0 8px 0 var(--tqd);transform:rotate(-4deg)}
+.cover h2{font-size:clamp(34px,9vw,48px)}
+.cover .qq{font:700 22px "Baloo 2";color:var(--tq);margin-bottom:10px}
+.time{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px;font-weight:700;color:var(--soft);margin:4px}
+.radar{max-width:390px;margin:0 auto}
+.radar svg{display:block;width:100%;height:auto}
+.parts{display:grid;gap:12px;margin-top:8px}
+.part{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:2px 10px;align-items:center}
+.part span{font-weight:700;font-size:15.5px}
+.part output{grid-row:span 2;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font:800 19px "Baloo 2";background:var(--tq2);color:var(--tq)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:10px;background:linear-gradient(90deg,var(--tq) var(--p,44%),#eadfca var(--p,44%))}
+input[type=range]::-moz-range-track{height:10px;border-radius:10px;background:linear-gradient(90deg,var(--tq) var(--p,44%),#eadfca var(--p,44%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-8px;border-radius:50%;background:#fff;border:4px solid var(--gd);box-shadow:0 2px 6px rgba(0,0,0,.18)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:4px solid var(--gd)}
+.scale{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--soft);font-weight:700;margin-bottom:4px}
+.read{text-align:center;font-weight:700;margin-top:6px}
+.read b{color:var(--tq)}
+.sign{background:#fff;border:3px solid var(--tq);border-radius:24px;padding:20px;margin:16px 0;font-size:17px;line-height:1.7}
+.sign .f{font-family:Caveat,cursive;font-size:38px;color:var(--tqd);border-bottom:2px solid var(--ink);display:inline-block;min-width:200px;line-height:1.1;padding:0 6px}
+.sign mark{background:var(--gd2);border-radius:6px;padding:0 4px;font-weight:800;color:var(--ink)}
+.bcard{background:#fff;border-radius:20px;padding:14px 16px;margin:10px 0;border-left:6px solid var(--tq)}
+.bcard b{font:700 17px "Baloo 2";display:block}
+.bcard p{font-size:15.5px;margin:4px 0 0}
+
+.portada{text-align:center}
+.portada .seal{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--tq);color:var(--tq);border-radius:99px;padding:5px 14px 5px 6px;font:700 14px "Baloo 2"}
+.portada .seal b{width:26px;height:26px;border-radius:50%;background:var(--tq);color:#fff;display:grid;place-items:center;font-size:13px}
+.portada h1{font-size:clamp(40px,11vw,60px);font-weight:800;line-height:1;margin:16px 0 10px}
+.portada h1 em{font-style:normal;color:var(--tq)}
+.portada .sub{font:700 clamp(19px,5vw,23px) "Baloo 2";color:var(--soft)}
+.map{margin:18px 0 10px;background:#fff;border-radius:28px;box-shadow:0 10px 30px rgba(22,50,79,.08);padding:6px}
+.map svg{display:block;width:100%;height:auto}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;max-width:340px;margin-left:auto;margin-right:auto;min-height:52px;border:0;border-radius:99px;background:var(--tq);color:#fff;font-size:18px;font-weight:700;cursor:pointer;margin-top:14px;box-shadow:0 6px 0 var(--tqd);transition:transform .12s,box-shadow .12s;text-decoration:none;padding:0 20px;text-align:center}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--tqd)}
+.btn.gold{background:var(--gd);box-shadow:0 6px 0 var(--gdd);color:#16324F}
+.btn.ghost{background:#fff;color:var(--tq);box-shadow:0 4px 0 var(--line);border:2px solid var(--tq)}
+.navw{margin-top:28px;text-align:center}
+.nx{font-size:14px;color:var(--soft);font-weight:700;margin-bottom:10px}
+.nx b{color:var(--ink)}
+.nav{display:flex;justify-content:center;gap:12px}
+.pb{min-height:48px;min-width:132px;border-radius:99px;padding:0 22px;font:700 16.5px "Baloo 2";cursor:pointer;transition:transform .12s,box-shadow .12s;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.pb:active{transform:translateY(3px)}
+.pb:focus-visible{outline:3px solid var(--gd);outline-offset:3px}
+.pb.prev{background:#fff;color:var(--soft);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.pb.next{background:var(--tq);color:#fff;border:2px solid var(--tq);box-shadow:0 4px 0 var(--tqd)}
+.btns{display:grid;gap:12px;margin-top:16px}
+.btns .btn{margin-top:0}
+.foot{text-align:center;font-size:13px;color:var(--soft);font-weight:700;margin-top:18px}
+.pager{text-align:center;font-size:13px;color:var(--soft);font-weight:700;margin-top:22px}
+
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.stat{background:#fff;border-radius:22px;padding:16px 12px;text-align:center;box-shadow:0 8px 24px rgba(22,50,79,.07)}
+.stat b{display:block;font:800 30px/1 "Baloo 2";color:var(--tq)}
+.stat.g b{color:var(--gdd)}
+.stat span{display:block;font:700 14px/1.35 Nunito;margin-top:6px}
+.hello{display:flex;gap:14px;align-items:center;background:#fff;border-radius:24px;padding:16px;box-shadow:0 8px 24px rgba(22,50,79,.07);margin:12px 0}
+.hello .av{flex:none;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--tq),var(--tqd));color:#fff;display:grid;place-items:center;font:800 30px "Baloo 2";box-shadow:0 0 0 4px var(--gd2)}
+.hello p{margin:0;font-weight:600}
+.day1{background:linear-gradient(135deg,var(--tq),var(--tqd));color:#fff;border-radius:24px;padding:20px;margin:16px 0;display:flex;gap:14px;align-items:flex-start}
+.day1 .n{flex:none;width:58px;height:58px;border-radius:18px;background:var(--gd);color:#16324F;display:grid;place-items:center;font-size:28px}
+.day1 h3{margin:0 0 4px;font-size:20px}
+.day1 p{margin:0;font-size:15.5px;font-weight:600}
+.persona{display:flex;gap:14px;align-items:center}
+.persona .av{flex:none;width:58px;height:58px;border-radius:50%;background:var(--gd2);display:grid;place-items:center;font-size:30px;border:3px solid var(--gd)}
+
+/* habilidades → CV */
+.cvOut{background:linear-gradient(135deg,var(--tq),var(--tqd));color:#fff;border-radius:22px;padding:18px;margin-top:14px}
+.cvOut h3{margin:0 0 8px!important;font-size:19px;color:#fff}
+.cvOut ul{margin:0;padding-left:20px}
+.cvOut li{margin:4px 0;font-weight:700;font-size:15.5px}
+.cvOut .empty{color:#e3f4f3}
+.mini{font-size:13px;font-weight:700;color:var(--soft);margin-top:2px;display:block}
+
+/* caminos */
+.cam{background:#fff;border-radius:22px;margin:12px 0;box-shadow:0 6px 18px rgba(22,50,79,.06);overflow:hidden;border:2px solid transparent}
+.cam.on{border-color:var(--tq)}
+.cam .hd{display:flex;gap:12px;align-items:center;padding:14px 16px;background:var(--tq2)}
+.cam .hd i{font-style:normal;font-size:26px;width:46px;height:46px;flex:none;border-radius:14px;background:#fff;display:grid;place-items:center}
+.cam .hd b{font:800 19px/1.15 "Baloo 2";display:block}
+.cam .hd small{font:600 14px Nunito;color:var(--soft)}
+.cam .bd{padding:12px 16px 14px;display:grid;gap:8px;font-size:15px}
+.cam .bd div{display:flex;gap:8px}
+.cam .bd em{font-style:normal;font-weight:800;flex:none;width:22px}
+.stars{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:4px}
+.stars span{font:700 14px Nunito;color:var(--soft);flex-basis:100%}
+.star{width:44px;height:44px;border-radius:12px;border:2px solid var(--line);background:#fff;font-size:22px;color:#e3d8bf;cursor:pointer;display:grid;place-items:center;line-height:1}
+.star.on{background:var(--gd);border-color:var(--gd);color:#fff}
+.star:focus-visible{outline:3px solid var(--tq);outline-offset:2px}
+.pick{margin-top:6px;background:none;border:2px solid var(--tq);color:var(--tq);border-radius:99px;min-height:44px;padding:0 16px;font:700 15px "Baloo 2";cursor:pointer}
+.cam.on .pick{background:var(--tq);color:#fff}
+
+.aha{background:var(--ink);color:#fff;border-radius:22px;padding:18px 20px;margin:16px 0}
+.aha span{display:inline-block;background:var(--gd);color:var(--ink);border-radius:99px;padding:3px 12px;font:800 13px Nunito;margin-bottom:8px}
+.aha p{margin:0;font:700 clamp(18px,4.8vw,21px)/1.35 "Baloo 2"}
+.fs{display:flex;gap:14px;position:relative;padding-bottom:14px}
+.fs:last-child{padding-bottom:0}
+.fs:not(:last-child)::before{content:"";position:absolute;left:18px;top:42px;bottom:2px;border-left:3px dashed var(--gd)}
+.fs i{font-style:normal;flex:none;width:40px;height:40px;border-radius:50%;background:var(--tq);color:#fff;display:grid;place-items:center;font:800 19px "Baloo 2"}
+.fs b{font:800 18px "Baloo 2";display:block;margin-top:6px}
+.fs p{margin:2px 0 0;font-size:15.5px}
+.hk{background:var(--gd2);border-radius:16px;padding:12px 14px;margin-top:10px}
+.hk b,.er b{font:800 16.5px/1.25 "Baloo 2";display:block}
+.hk b::before{content:"⚡ "}
+.hk p,.er p{margin:3px 0 0;font-size:15px}
+.er{background:#fdfaf2;border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-top:10px}
+.er b::before{content:"✗ ";color:var(--gdd)}
+.pitch{background:#fff;border:3px dashed var(--tq);border-radius:22px;padding:18px;margin:16px 0}
+.pitch small{font:800 13px Nunito;color:var(--tq)}
+.pitch p{font:700 18px/1.45 "Baloo 2";margin:6px 0 0}
+.next2{display:grid;gap:12px}
+.nc{background:#fff;border-radius:22px;padding:18px;border:2px solid var(--line);display:flex;gap:14px}
+.nc .e{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:var(--tq2)}
+.nc small{font:800 12.5px Nunito;color:var(--tq);display:block}
+.nc h3{margin:2px 0 4px;font-size:20px}
+.nc p{margin:0;font-size:15.5px}
+.sum h3{font-size:18px;margin:16px 0 6px;color:var(--tq)}
+.sum .box{background:#fdfaf2;border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-size:15.5px}
+.sum table{width:100%;border-collapse:collapse;font-size:15px}
+.sum td,.sum th{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.sum th{font:800 13px Nunito;color:var(--soft)}
+.goalBox{background:linear-gradient(135deg,var(--tq),var(--tqd));color:#fff;border-radius:24px;padding:20px;text-align:center}
+.goalBox small{font-weight:700;opacity:.9}
+.goalBox strong{display:block;font:800 clamp(20px,5.5vw,26px)/1.2 "Baloo 2";margin:6px 0}
+.goalBox ol{text-align:left;margin:8px 0 0;padding-left:22px;font-weight:700}
+.goalBox ol li{margin:4px 0}
+.ok{text-align:center;color:var(--tq);font-weight:700;font-size:15px;min-height:22px;margin-top:8px}
+.empty{color:var(--soft);font-style:italic}
+@media print{
+ body{background:#fff;font-size:12pt}
+ .top,.blobs,.drawer,.nav,.navw,.btn,.noprint,.pager{display:none!important}
+ .wrap{max-width:none;padding:0}
+ .card{box-shadow:none;border:1px solid #ddd;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="blobs" aria-hidden="true"><i></i><i></i></div>
+<header class="top">
+  <div class="in">
+    <button class="ib" id="homeB" aria-label="Ir al inicio" title="Ir al inicio">🏠</button>
+    <nav class="road" id="road" aria-label="Pasos del método RUTA"></nav>
+    <button class="ib" id="menuB" aria-label="Abrir índice" title="Índice">☰</button>
+  </div>
+  <div class="prog"><b id="progB"></b></div>
+</header>
+<div class="drawer" id="drawer"><div class="sh" id="shade"></div><div class="pn" role="dialog" aria-label="Índice de la guía"><h3>Índice <button class="ib" id="closeD" aria-label="Cerrar">✕</button></h3><div id="toc"></div></div></div>
+
+<main class="wrap">
+  <div id="page"></div>
+</main>
+
+<script>
+{
+const KEY="miMejorAnoProfesional";
+const BRAND="Revoluciona con Sandra";
+let D={};try{D=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}};
+const $=id=>document.getElementById(id);
+const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const AREAS=["Empleo o trabajo actual","Ingresos","Formación","Habilidades","Contactos","Marca personal y LinkedIn","Trámites (titulación, colegiatura, certificados)","Bienestar"];
+const SHORT=["Empleo","Ingresos","Formación","Habilidades","Contactos","LinkedIn","Trámites","Bienestar"];
+const AREA_TIP=["Define qué tipo de trabajo quieres y en qué tipo de organización: es la brújula de todo lo demás.","Averigua cuánto se paga en el mercado por el puesto que quieres. Negociar empieza por saber.","Elige una sola formación que te acerque a tu meta, en vez de acumular cursos sueltos.","Mira 5 ofertas del puesto que quieres y anota las habilidades que más se repiten: esa es tu lista de estudio.","Un mensaje por semana a un excompañero, docente o colega mantiene tu red viva.","Tu titular de LinkedIn es tu vitrina: carrera + lo que sabes hacer + lo que buscas.","Pon fecha a tus trámites pendientes, sobre todo si aún no te titulas: muchos puestos, ascensos y concursos piden el título o la colegiatura.","Sin energía no hay plan que aguante: protege tu descanso como una reunión importante."];
+const CAMINOS=[
+ {i:"💼",n:"Conseguir trabajo",s:"Mi primer empleo o uno mejor",pro:"Ganas experiencia, ingresos y red de contactos desde el inicio.",con:"La búsqueda puede tomar meses y desanima si postulas sin estrategia.",pide:"Un tipo de puesto claro, CV y LinkedIn adaptados, y constancia en la búsqueda."},
+ {i:"📈",n:"Crecer donde estoy",s:"Un ascenso, más responsabilidad o un aumento",pro:"Ya conoces la organización y te conocen: tu historial juega a favor.",con:"Depende en parte de vacantes y decisiones que no controlas.",pide:"Hacer visible tu aporte con resultados y prepararte para el puesto antes de que se abra."},
+ {i:"🎓",n:"Especializarme o hacer una maestría",s:"Seguir formándome",pro:"Profundizas, te diferencias y abres puertas a puestos más especializados.",con:"Pide dinero y tiempo; no garantiza por sí sola un mejor puesto.",pide:"Elegir con criterio qué puertas abre, cómo la pagarás y cómo la combinarás con tu trabajo."},
+ {i:"🔀",n:"Cambiar de área",s:"Lo que hago hoy no es lo que quiero",pro:"Te acercas a lo que de verdad te motiva y aprovechas lo que ya sabes.",con:"Al inicio puedes sentir que empiezas de nuevo o ganar algo menos.",pide:"Identificar qué habilidades transfieres y conocer a personas que ya trabajan en esa área."},
+ {i:"🚀",n:"Emprender o trabajar como independiente",s:"Ofrecer mis servicios o crear mi negocio",pro:"Autonomía, flexibilidad y la posibilidad de crecer a tu ritmo.",con:"Ingresos variables al inicio y todo depende de ti.",pide:"Comprobar que alguien pagaría por lo que ofreces antes de invertir, y un colchón para empezar."}
+];
+const SKILLS=[
+ ["Busqué, leí y organicé antecedentes y fuentes","Investigación y análisis de información especializada"],
+ ["Planteé un problema y objetivos","Identificación de problemas y formulación de objetivos medibles"],
+ ["Diseñé o apliqué un instrumento (encuesta, entrevista, ficha)","Diseño y aplicación de instrumentos de recolección de datos"],
+ ["Procesé datos (Excel, SPSS, Atlas.ti u otro)","Procesamiento y análisis de datos con herramientas digitales"],
+ ["Redacté un informe extenso con normas de citación","Redacción de informes técnicos con normas de citación (APA u otras)"],
+ ["Cumplí plazos y entregas con mi asesor","Gestión de plazos y entregables en proyectos de largo plazo"],
+ ["Recibí observaciones y las corregí","Apertura a la retroalimentación y mejora continua"],
+ ["Sustenté ante un jurado","Presentación y defensa de resultados ante evaluadores expertos"],
+ ["Coordiné con varias personas (asesor, participantes, una empresa)","Coordinación con diversos actores y comunicación efectiva"],
+ ["Propuse conclusiones y recomendaciones","Elaboración de propuestas de mejora basadas en evidencia"]
+];
+if(!D.wheel)D.wheel=AREAS.map(()=>5);
+if(!D.cam)D.cam={};
+
+/* ---------- bloques ---------- */
+const T=h=>({t:"txt",h}), TIP=(b,h,ic="💡")=>({t:"tip",b,h,ic}), EX=h=>({t:"ex",h}), QT=(h,a)=>({t:"quote",h,a});
+const Q=(id,l,ph="",hint="")=>({t:"q",id,l,ph,hint}), S=(id,l,ph="",hint="")=>({t:"s",id,l,ph,hint});
+const CH=(id,l,o,multi=false)=>({t:"chips",id,l,o,multi}), CK=(id,l,o)=>({t:"check",id,l,o});
+const R=(id,l,cols,o={})=>({t:"rows",id,l,cols,...o}), C=(...b)=>({t:"card",b});
+const AHA=h=>({t:"aha",h}), HK=a=>({t:"hacks",a}), FR=a=>({t:"frame",a}), ERR=a=>({t:"errs",a});
+const LI=a=>T('<ul class="ck">'+a.map(x=>"<li><span>"+x+"</span></li>").join("")+"</ul>");
+
+/* ---------- páginas ---------- */
+const P=[];
+const pg=(sec,title,blocks)=>P.push({sec,title,blocks});
+
+/* INICIO */
+pg("i","Portada",[{t:"portada"}]);
+pg("i","Bienvenida",[
+ T('<span class="kick"><b>👋</b>Bienvenida</span><h2>Terminaste la universidad. Ahora empieza tu mejor año profesional</h2>'),
+ T('<p class="lead">Lo lograste: saliste de la universidad. Y quizás, junto con la alegría, apareció una pregunta: <b>“¿y ahora qué?”</b></p>'),
+ {t:"forWho"},
+ T('<p>Es normal. En la universidad tenías un camino con reglas claras: cursos, profesores, fechas. Ahora el camino lo diseñas tú. Y cuando nadie te pone fechas, es fácil que los meses pasen sin avanzar.</p><p>Esta guía existe para que eso no te pase. No importa si saliste hace un mes o hace años: aquí vas a <b>convertir tu carrera en resultados</b>.</p>'),
+ C(T('<h3>Al terminar esta guía tendrás:</h3>'),LI(["Claro <b>todo lo que ya ganaste</b> en tu carrera, convertido en frases para tu CV","Tu <b>rueda de la vida profesional</b>: dónde estás hoy en cada área","El <b>camino que eliges</b> este año, decidido con criterio","<b>3 metas medibles</b> para tu mejor año, escritas y firmadas","Tus metas en <b>hitos con fecha</b> y tu plan mes a mes, semana a semana y día a día","Hábitos profesionales, un <b>tablero de avance</b> y un plan B","<b>Tu plan en una página</b>, listo para imprimir o guardar"])),
+ T('<div class="day1"><div class="n">🎓</div><div><h3>Terminar la universidad no es la meta final: es tu punto de partida</h3><p>Con tu carrera demostraste que puedes terminar un proyecto largo y difícil. Esa misma capacidad es la que ahora vas a usar para diseñar tu carrera.</p></div></div>'),
+ TIP("Una promesa","No tienes que tenerlo todo resuelto hoy. Solo tienes que dar el siguiente paso, y esta guía te dice cuál es.","🤝")
+]);
+pg("i","Quién soy",[
+ T('<span class="kick"><b>🙋‍♀️</b>Quién soy</span><h2>Hola, soy Sandra</h2>'),
+ T('<div class="hello"><div class="av">S</div><p>Ingeniera industrial, coach y empresaria. Desde <b>Revoluciona con Sandra</b> ayudo a profesionales a planificar su crecimiento y convertir sus metas en resultados.</p></div>'),
+ T('<div class="stats"><div class="stat"><b>+10</b><span>años acompañando a tesistas hasta su título</span></div><div class="stat g"><b>RUTA</b><span>mi método, creado hace más de 4 años</span></div></div>'),
+ T('<p>Antes de acompañar a tesistas fui <b>gerente de proyectos</b> en un corporativo, especialista en mejora de procesos y planeamiento estratégico. También soy coach ontológica certificada.</p><p>En todos estos años vi a muchas personas lograr su título… y luego quedarse quietas, sin saber cuál era el siguiente paso. Esta guía nace para eso.</p>'),
+ C(T('<h3>¿Por qué planificar tu carrera como un proyecto?</h3><p>Como gerente de proyectos aprendí algo que aplica a todo: <b>las metas no se logran con ganas, se logran con un plan</b>.</p><p style="margin:0">Tu año profesional tiene un inicio, un final, metas y entregables. Cuando lo ves así, deja de ser una incertidumbre y se convierte en un camino.</p>'))
+]);
+pg("i","El método RUTA",[
+ T('<span class="kick"><b>🗺</b>El método</span><h2>El método RUTA en 1 página</h2>'),
+ QT("RUTA: Reconoce dónde estás, Ubica a dónde quieres llegar, Transforma lo que te frena y Acciona para lograrlo."),
+ {t:"rutaTable"},
+ TIP("El peso está en la A","Los pasos R, U y T te preparan. En el paso A conviertes todo en un plan concreto: ahí está la mayor parte del trabajo.","⚖️")
+]);
+pg("i","Cómo usar esta guía",[
+ T('<span class="kick"><b>📘</b>Instrucciones</span><h2>Cómo usar esta guía</h2>'),
+ C(T('<h3>Tú eliges tu ritmo</h3><p>Puedes avanzar <b>un paso por semana</b> o hacerla completa <b>en un fin de semana</b>. Lo importante no es la velocidad: es llegar al final con tu plan listo.</p><p><span class="time">R · 40 min</span><span class="time">U · 40 min</span><span class="time">T · 60 min</span><span class="time">A · 90 min</span></p>')),
+ C(T('<h3>Cómo está hecho cada ejercicio</h3>'),LI(["Una <b>instrucción corta</b> de qué hacer","Un <b>ejemplo ya resuelto</b> (el botón dorado “Ver el ejemplo de Diego”)","Al inicio de cada paso, la página <b>Cómo recorrer este paso</b>: contexto, un marco de acción, un momento ajá, hacks y errores comunes","Tu <b>espacio para escribir</b> directamente en la pantalla"])),
+ C(T('<h3>Conoce a Diego, tu referencia</h3><div class="persona"><div class="av">👨‍💼</div><p class="exn" style="margin:0">Diego se tituló en Ingeniería Industrial hace un año. Trabaja como asistente de producción, quiere pasar al área de calidad y no sabe si primero hacer una maestría.</p></div><p style="margin-top:10px">Lo verás en cada ejercicio para que sepas cómo llenarlo. Tu caso puede ser distinto: úsalo como guía, no como molde.</p>')),
+ TIP("Sirve para cualquier situación","Si ya te titulaste, si egresaste y aún no te titulas, si buscas trabajo, si ya trabajas o si eres independiente: los ejercicios se adaptan a ti. Donde Diego habla de su empleo, tú habla de tu realidad.","🧩"),
+ TIP("Importante","Tus respuestas se quedan en este dispositivo, en el mismo navegador. Al final reunimos todo en <b>Mi plan en una página</b> para que lo imprimas o lo copies.","📌")
+]);
+
+/* R */
+pg("R","Portada · Reconoce",[{t:"cover",L:"R",n:"Reconoce",q:"¿Dónde estoy?",d:"Antes de mirar hacia adelante, reconoce todo lo que ya lograste en tu carrera.",time:"40 min",quote:["Extrae las lecciones de tus experiencias para que puedan servirte como herramientas para avanzar.",""]}]);
+pg("R","Cómo recorrer el paso Reconoce",[
+ T('<span class="kick"><b>R</b>Antes de empezar</span><h2>Cómo recorrer el paso Reconoce</h2><p class="lead">Este paso no es para recordar por nostalgia: es para descubrir el valor que ya tienes y aprender a contarlo.</p>'),
+ C(T('<h3>🔍 Por qué importa</h3><p>Al salir de la universidad, muchas personas sienten que “no tienen nada que mostrar”. Casi nunca es falta de experiencia: es falta de traducción. Hiciste proyectos, cumpliste plazos, investigaste y expusiste; solo que nadie te enseñó a ponerlo en palabras que una empresa entienda.</p><p style="margin:0">Quien sabe lo que vale se presenta con seguridad. Y quien se presenta con seguridad abre más puertas.</p>')),
+ FR([["Recolecta","Haz una lista sin filtro de todo lo que hiciste: cursos que te marcaron, proyectos, prácticas, tesis, voluntariados, trabajos."],["Traduce","Convierte cada experiencia en una habilidad con una prueba: “organicé…”, “analicé…”, “logré…”."],["Cuenta","Arma tu presentación de 30 segundos: quién eres, qué haces bien y hacia dónde vas."]]),
+ AHA("Tu experiencia no empezó con tu primer contrato. Empezó el día en que entregaste tu primer proyecto con fecha límite."),
+ HK([["La fórmula Hice · Logré · Aprendí","Para cada experiencia escribe una línea de cada una. Es la base de tu CV, tu LinkedIn y tus entrevistas."],["Pregunta a 3 personas","Pide a un excompañero, un docente y alguien de tu familia que te digan en una palabra en qué eres bueno. Verás fortalezas que tú das por obvias."],["Revisa tu galería y tus correos","Las fotos y correos del último año te recuerdan logros que olvidaste: presentaciones, certificados, felicitaciones."]]),
+ ERR([["Minimizar lo que hiciste","“Solo era un trabajo de la universidad.” Si tuvo un problema, un proceso y un resultado, es experiencia."],["Copiar frases genéricas","“Proactivo, responsable, trabajo en equipo” lo dice todo el mundo. Lo que te diferencia es la prueba concreta."]])
+]);
+pg("R","Celebra tu título",[
+ T('<h2>Celebra tu título</h2><p class="lead">Muchos pasan de la sustentación al “¿y ahora qué?” sin detenerse a celebrar. Tú sí lo vas a hacer.</p>'),
+ EX('<p><b>Lo que me costó:</b> <span class="exn">trabajar de día y escribir de noche durante un año.</span></p><p><b>Lo que superé:</b> <span class="exn">el miedo al jurado y las ganas de dejarlo cuando cambié de asesor.</span></p><p><b>De qué me siento orgulloso:</b> <span class="exn">de no haberme rendido y de que mi propuesta de mejora le sirvió a una empresa real.</span></p>'),
+ C(Q("r_costo","¿Qué te costó lograr tu título?","Tiempo, desvelos, dinero, renuncias…"),Q("r_supere","¿Qué superaste en el camino?"),Q("r_orgullo","¿De qué te sientes orgulloso u orgullosa?")),
+ AHA("Lo que te costó llegar hasta aquí es la mejor prueba de lo que eres capaz de lograr otra vez."),
+ TIP("Hazlo visible","Escribe en un papel “Lo logré” con la fecha de tu sustentación y ponlo donde lo veas. Te va a recordar de qué eres capaz cuando dudes.","🎉")
+]);
+pg("R","Preguntas poderosas para tu carrera",[
+ T('<h2>Preguntas poderosas para tu carrera</h2><p class="lead">Las buenas preguntas abren puertas. Responde con honestidad: nadie más va a leer esto.</p>'),
+ EX('<p><b>¿Quién soy como profesional?</b> <span class="exn">Alguien ordenado, que mejora procesos y que aprende rápido.</span></p><p><b>¿Qué me da energía?</b> <span class="exn">Resolver problemas con datos.</span> <b>¿Qué me la quita?</b> <span class="exn">Las tareas repetitivas sin sentido.</span></p><p><b>¿Cuánto invierto en mí?</b> <span class="exn">Casi nada desde que me titulé.</span></p><p><b>¿Lo que hago hoy me lleva a donde quiero?</b> <span class="exn">A medias: aprendo, pero no estoy en el área que quiero.</span></p>'),
+ C(Q("r_q1","1. ¿Quién soy como profesional? ¿Y quién no soy?"),Q("r_q2","2. ¿Qué me da energía en el trabajo? ¿Qué me la quita?"),Q("r_q3","3. ¿Cuánto tiempo y dinero estoy invirtiendo en mí?"),Q("r_q4","4. ¿Lo que hago hoy me lleva a donde quiero llegar?"),Q("r_q5","5. ¿Qué me digo cuando pienso en mi futuro profesional?","Las frases que te repites"))
+]);
+pg("R","Inventario de logros y habilidades",[
+ T('<h2>Inventario de logros y habilidades</h2><p class="lead">Tu tesis, tus trabajos de investigación y tus proyectos de la universidad no fueron solo requisitos: fueron un entrenamiento. Marca lo que hiciste y mira cómo se traduce en el lenguaje que buscan las empresas.</p>'),
+ {t:"skills"},
+ EX('<p class="exn">Diego marcó 8 de 10. Copió sus frases y las usó para reescribir la sección “Habilidades” de su CV y su “Acerca de” en LinkedIn.</p>'),
+ C(Q("r_otros","Otros logros y habilidades (prácticas, trabajos, voluntariados, cursos)","Ej.: hice prácticas en logística, lideré un equipo de voluntarios…")),
+ C(T('<h3>⭐ Convierte tu tesis o un proyecto en una historia para entrevistas</h3><p>Cuando te pregunten por tu experiencia, cuéntala con el método STAR, una estructura muy usada en entrevistas:</p>'),LI(["<b>S · Situación:</b> el contexto o el problema","<b>T · Tarea:</b> lo que te tocaba lograr","<b>A · Acción:</b> lo que hiciste tú, paso a paso","<b>R · Resultado:</b> lo que lograste, con números si puedes"]),EX('<p class="exn">S: en una empresa de envases había muchos reprocesos. T: en mi tesis debía encontrar la causa. A: medí fallas durante 3 meses y propuse un registro diario. R: la empresa lo adoptó y los reprocesos bajaron.</p>'),Q("r_star","Mi historia STAR","Situación… Tarea… Acción… Resultado…")),
+ AHA("No te van a contratar por lo que hiciste, sino por cómo lo cuentas. La misma tesis puede sonar a requisito o a proyecto real.")
+]);
+pg("R","La lección más importante",[
+ T('<h2>La lección más importante de esta etapa</h2><p class="lead">¿Qué te enseñó el camino hasta tu título? Extrae la lección para que sea una herramienta y no solo un recuerdo.</p>'),
+ EX('<p class="exn">“Aprendí que avanzo cuando tengo fechas y alguien a quien rendirle cuentas. Sin eso, lo postergo todo.”</p>'),
+ C(Q("r_leccion","La lección más importante que me dejó esta etapa","Aprendí que…"))
+]);
+pg("R","Mi presentación de 30 segundos",[
+ T('<h2>Mi presentación de 30 segundos</h2><p class="lead">“Cuéntame de ti” es la pregunta más común en entrevistas, eventos y conversaciones. Si tienes tu respuesta lista, te presentas con seguridad en cualquier lugar.</p>'),
+ C(T('<h3>La fórmula en 4 piezas</h3>'),LI(["<b>Quién soy:</b> tu carrera y tu situación","<b>Lo que hago bien:</b> tu mayor fortaleza","<b>Un logro:</b> algo concreto que hiciste","<b>Hacia dónde voy:</b> lo que buscas o construyes ahora"])),
+ EX('<p class="exn">“Soy ingeniero industrial, titulado hace un año. Lo que mejor hago es encontrar fallas en procesos y proponer mejoras: en mi tesis propuse un registro que la empresa adoptó. Hoy trabajo en producción y me estoy preparando para el área de calidad.”</p>'),
+ C(S("r_p1","1. Quién soy","Ej.: Soy administradora, egresada hace 6 meses"),S("r_p2","2. Lo que hago bien","Ej.: Lo que mejor hago es organizar procesos"),S("r_p3","3. Un logro concreto","Ej.: En mi tesis analicé la satisfacción de 200 clientes"),S("r_p4","4. Hacia dónde voy","Ej.: Hoy busco mi primer empleo en el área comercial")),
+ {t:"pitch"},
+ HK([["Grábate","Dila 3 veces y grábate con el celular. Al escucharte notarás qué sobra y qué suena a discurso memorizado."],["Adáptala al lugar","En una entrevista, termina con lo que buscas en ese puesto. En un evento, termina con una pregunta a la otra persona."]])
+]);
+pg("R","Cierre · Reconoce",[
+ T('<span class="kick"><b>R</b>Cierre del paso</span><h2>Lo que reconozco de mí como profesional</h2><p class="lead">Resume este paso en tres frases. Son tu punto de partida.</p>'),
+ EX('<p class="exn">Reconozco que tengo más habilidades de las que pongo en mi CV. Me llevo que funciono mejor con fechas. Desde hoy, mi crecimiento tiene un plan.</p>'),
+ C(S("r_c1","Reconozco que…"),S("r_c2","Me llevo…"),S("r_c3","Desde hoy…")),
+ TIP("¡Terminaste el paso R!","Ya sabes todo lo que traes contigo. Ahora vamos a ubicar exactamente dónde estás.","✅")
+]);
+
+/* U */
+pg("U","Portada · Ubica",[{t:"cover",L:"U",n:"Ubica",q:"¿A dónde quiero llegar?",d:"Mide tu situación profesional área por área, descubre tu tiempo real y define tu punto A y tu punto B.",time:"40 min",quote:["No importa dónde estés hoy, sino lo que vas a hacer para conquistar tu mañana.",""]}]);
+pg("U","Cómo recorrer el paso Ubica",[
+ T('<span class="kick"><b>U</b>Antes de empezar</span><h2>Cómo recorrer el paso Ubica</h2><p class="lead">Este paso es tu GPS: ningún navegador puede darte una ruta si no sabe dónde estás.</p>'),
+ C(T('<h3>🔍 Por qué importa</h3><p>Muchas personas planifican desde lo que creen que les falta, no desde lo que realmente les falta. Por eso se inscriben en cursos que no necesitan o postulan a puestos que no las acercan a lo que quieren.</p><p style="margin:0">Medir antes de actuar te ahorra meses y dinero.</p>')),
+ FR([["Mide","Califica tu rueda con honestidad: cómo estás hoy, no cómo te gustaría estar."],["Prioriza","Elige 1 o 2 áreas palanca: las que, si mejoran, empujan a las demás."],["Calcula tu tiempo","Cuenta tus horas reales, no las ideales. Tu plan tiene que caber en tu semana."],["Define tu destino","Describe tu punto B tan claro que puedas verlo: puesto, lugar, ingresos, cómo te sientes."]]),
+ AHA("No necesitas subir todas las áreas a 10. Necesitas que las 2 que te frenan dejen de frenarte."),
+ HK([["El perfil espejo","Busca en LinkedIn a 3 personas que ya estén donde quieres estar. Mira qué estudiaron, dónde empezaron y qué pasos dieron: es un mapa gratuito."],["La conversación de 20 minutos","Escríbele a alguien que trabaja en tu punto B y pídele 20 minutos para preguntarle cómo llegó. Una pregunta concreta y respetuosa suele recibir un sí."],["Auditoría de tiempo","Revisa el tiempo de pantalla de tu celular de la última semana. Muchas veces aparece una hora diaria que puedes recuperar para crecer."]]),
+ ERR([["Un punto B difuso","“Estar mejor” no es un destino. “Trabajar como analista de calidad en una empresa mediana” sí lo es."],["Querer mejorar todo a la vez","Ocho frentes abiertos son igual a ningún avance visible. Dos áreas palanca bien trabajadas mueven las demás."]])
+]);
+pg("U","Rueda de mi vida profesional",[
+ T('<h2>Rueda de mi vida profesional</h2><p class="lead">Califica del 1 al 10 qué tan satisfecho o satisfecha estás hoy con cada área.</p>'),
+ EX('<p class="exn">Empleo 5 · Ingresos 4 · Formación 6 · Habilidades 6 · Contactos 3 · LinkedIn 2 · Trámites 4 · Bienestar 6</p><p>Su rueda muestra que sabe hacer su trabajo, pero casi nadie lo sabe: sus contactos y su LinkedIn están muy bajos.</p>'),
+ {t:"wheel"}
+]);
+pg("U","Cómo leer tu rueda",[
+ T('<h2>Cómo leer tu rueda</h2><p class="lead">Tu rueda no es una nota: es un mapa. Si fuera la llanta de un auto, ¿avanzaría suave o a saltos?</p>'),
+ {t:"wheelMini"},
+ {t:"leverage"},
+ C(LI(["<b>Tu promedio</b> te dice tu etapa: construyendo bases (menos de 4), en pleno despegue (de 4 a 7) o listo para el gran salto (más de 7).","<b>Las áreas más bajas</b> no son un fracaso: son las que más rápido pueden mejorar tu año.","<b>Busca tu área palanca:</b> la que, si mejora, empuja a las demás. Por ejemplo, mejorar tus contactos suele mover tu empleo y tus ingresos.","<b>No intentes subir todo a la vez.</b> Elige 1 o 2 áreas para este año; las demás van después."])),
+ EX('<p class="exn">Mis áreas más bajas son LinkedIn (2) y Contactos (3). Si las mejoro, me van a ver en el área de calidad, y eso empuja mi empleo y mis ingresos. Esas son mis palancas.</p>'),
+ C(Q("u_palanca","¿Cuáles son tus 1 o 2 áreas palanca y por qué?","Mis áreas palanca son… porque…"))
+]);
+pg("U","Mis roles y mi tiempo",[
+ T('<h2>Mis roles y mi tiempo</h2><p class="lead">Tu crecimiento compite con todo lo demás. Anota cuántas horas a la semana le das a cada rol para descubrir tu tiempo real.</p>'),
+ EX('<p class="exn">Trabajo 48 h · Traslados 8 h · Familia y casa 18 h · Dormir y salud 60 h · Otros 10 h = 144 h. Me quedan 24 h, pero siendo realista puedo darle <b>5 h a la semana</b> a mi crecimiento: 2 bloques entre semana y 3 horas el sábado.</p>'),
+ C(R("u_roles","Mis roles",["Horas por semana","¿Cómo me siento en este rol?"],{fixed:["Trabajo o búsqueda de empleo","Estudios (cursos, clases)","Traslados","Familia y casa","Dormir, descanso y salud","Otros"],types:["num","text"],ph:["Ej.: 40","Ej.: cansado pero estable"]}),{t:"hours"}),
+ C(CH("u_horas","¿Cuántas horas por semana le daré a mi crecimiento profesional?",["2 h","3 h","4 h","5 h","6 h","8 h","10 h o más"])),
+ TIP("Hack: tiempos muertos","Los traslados, las esperas y la hora de almuerzo sirven para tareas cortas: escuchar un podcast de tu área, leer una oferta o escribirle a un contacto.","🚌"),
+ TIP("Sé realista","Un plan de 15 horas semanales que no cumples vale menos que uno de 4 que sí cumples. Puedes subir las horas después.","⏱")
+]);
+pg("U","Mi punto A y mi punto B",[
+ T('<h2>Mi punto A y mi punto B</h2><p class="lead">El punto A es tu situación profesional hoy. El punto B es cómo quieres estar dentro de un año. Describe los dos y lo que hay entre ellos.</p>'),
+ EX('<p><b>Punto A:</b> <span class="exn">asistente de producción, sueldo justo, LinkedIn abandonado, colegiatura pendiente.</span></p><p><b>Punto B:</b> <span class="exn">trabajo como analista de calidad, gano más, estoy colegiado y tengo una certificación.</span></p><p><b>Entre los dos:</b> <span class="exn">colegiarme, actualizar CV y LinkedIn, aprender herramientas de calidad, conocer gente del área, postular o pedir el cambio interno.</span></p>'),
+ T('<div class="cols2"><div class="pa"><b>A · Hoy</b><p>Mi situación profesional actual</p></div><div class="pbx"><b>B · En un año</b><p>Mi mejor año profesional cumplido</p></div></div>'),
+ C(Q("u_a","Mi punto A (hoy)","Hoy trabajo / busco / gano / sé…"),Q("u_b","Mi punto B (dentro de un año)","Dentro de un año…"),Q("u_entre","¿Qué hay entre mi punto A y mi punto B?","Lista lo que falta, sin fechas todavía")),
+ C(T('<h3>🔎 Hack: mi perfil espejo</h3><p style="margin:0">Busca en LinkedIn a 3 personas que ya estén en tu punto B y anota qué hicieron para llegar ahí. Lo que se repite entre las tres es tu pista más valiosa.</p>'),R("u_espejo","Mis 3 perfiles espejo",["Persona o puesto","¿Qué hizo para llegar ahí?"],{n:3,ph:["Ej.: analista de calidad en una empresa de alimentos","Ej.: certificación en calidad y empezó como asistente"]})),
+ AHA("El camino a tu punto B casi nunca es un salto: es una escalera. Y otras personas ya dejaron marcados los escalones.")
+]);
+pg("U","Mis recursos y apoyos",[
+ T('<h2>Mis recursos y mis apoyos</h2><p class="lead">No tienes que hacerlo solo ni sola. Anota con quién y con qué cuentas, y cómo te ayuda cada uno.</p>'),
+ EX('<p class="exn">Mentor: mi exjefe de prácticas, que trabaja en calidad · Contactos: 3 compañeros de promoción en empresas grandes · Ahorros: para un curso corto · Herramientas: LinkedIn, cursos gratuitos con certificado, la bolsa de trabajo de mi universidad.</p>'),
+ C(R("u_apoyos","Mis apoyos",["¿Cómo me ayuda?"],{fixed:["Mentores o personas que admiro","Contactos (compañeros, docentes, exjefes)","Familia","Ahorros o recursos económicos","Herramientas (LinkedIn, bolsas de trabajo, cursos)","Otros"],ph:["Ej.: me puede recomendar"]}))
+]);
+pg("U","Cierre · Ubica",[
+ T('<span class="kick"><b>U</b>Cierre del paso</span><h2>Dónde estoy y a dónde voy</h2><p class="lead">Escríbelo en dos frases. Si las puedes decir en voz alta, ya tienes claridad.</p>'),
+ EX('<p class="exn">Estoy en un buen trabajo que no es el que quiero, y casi nadie conoce lo que sé hacer. Voy hacia el área de calidad, con 5 horas semanales, empezando por mis contactos y mi LinkedIn.</p>'),
+ C(S("u_c1","Estoy…"),S("u_c2","Voy hacia…")),
+ TIP("¡Terminaste el paso U!","Ya tienes tu mapa. Ahora toca soltar lo que te frena, elegir tu camino y diseñar tus metas.","✅")
+]);
+
+/* T */
+pg("T","Portada · Transforma",[{t:"cover",L:"T",n:"Transforma",q:"¿Qué tengo que cambiar?",d:"Resetea las creencias y hábitos que frenan tu carrera, elige tu camino y diseña tus metas del año.",time:"60 min",quote:["Lo que te trajo aquí no te llevará allí.","Marshall Goldsmith"]}]);
+pg("T","Cómo recorrer el paso Transforma",[
+ T('<span class="kick"><b>T</b>Antes de empezar</span><h2>Cómo recorrer el paso Transforma</h2><p class="lead">Aquí pasas de pensar a decidir. Es el paso donde más personas se quedan dando vueltas, por eso viene con herramientas para decidir sin paralizarte.</p>'),
+ C(T('<h3>🔍 Por qué importa</h3><p>Tener muchas opciones parece una ventaja, pero muchas veces paraliza: maestría, trabajo, emprender, cambiar de área… y al final no avanzas en ninguna.</p><p style="margin:0">Lo que te frena casi nunca es la falta de opciones. Son las creencias que te dicen que no estás listo y el miedo a elegir mal.</p>')),
+ FR([["Suelta","Identifica las creencias y los hábitos que te frenan, y reescríbelos."],["Elige","Escoge un camino principal para este año. Los demás esperan su turno."],["Comprométete","Convierte tu camino en 3 metas medibles y fírmalas."]]),
+ AHA("Elegir un camino no es cerrar los demás para siempre. Es decidir el orden."),
+ HK([["Prueba antes de decidir","Antes de pagar una maestría, toma un curso corto del tema. Antes de emprender, consigue un primer cliente. Un pequeño experimento te da respuestas que la duda no te da."],["Los 3 filtros","Un buen camino pasa 3 filtros: te da energía, lo puedes sostener con tu tiempo y dinero actuales, y te acerca a tu punto B."],["Busca evidencia en contra","Cuando una creencia te frene, pregúntate: ¿qué prueba tengo de que no es verdad? Casi siempre encuentras al menos una."]]),
+ ERR([["Esperar a estar seguro","La claridad llega al avanzar, no antes. Decide con la información que tienes y ajusta en el camino."],["Metas que dependen de otros","“Que me asciendan” depende de tu jefe. “Presentar 2 propuestas de mejora y pedir una evaluación” depende de ti."]])
+]);
+pg("T","Resetea tu mentalidad",[
+ T('<h2>Resetea tu mentalidad</h2><p class="lead">Hay frases que repetimos tanto que se vuelven verdad. Escribe al lado de cada una tu versión que impulsa.</p>'),
+ EX('<p>“No tengo experiencia” → <span class="exn">Tengo un año de trabajo y una tesis que resolvió un problema real: eso es experiencia.</span></p><p>“Sin contactos no se consigue nada” → <span class="exn">Los contactos se construyen: empiezo con un mensaje por semana.</span></p><p>“Tengo que aceptar lo primero que salga” → <span class="exn">Puedo elegir con criterio a qué digo sí.</span></p>'),
+ C(R("t_creencias","De la creencia que frena a la que impulsa",["Mi versión que impulsa"],{fixed:["“No tengo experiencia”","“Sin contactos no se consigue nada”","“Tengo que aceptar lo primero que salga”","“Ya es tarde para cambiar de rumbo”","“Otros están más preparados que yo”","“Primero consigo trabajo y después planifico”"],ph:["Escribe tu nueva frase"]}),Q("t_creencia_mia","¿Tienes otra creencia que te frene? Escríbela y transfórmala","Lo que me digo → lo que elijo creer")),
+ AHA("Tus creencias no solo describen tu realidad: la construyen. Cuando cambias lo que te dices, cambias lo que te atreves a intentar."),
+ TIP("Truco de coach","Lee en voz alta tus nuevas frases cada mañana durante una semana. Tu mente empieza a creer lo que escucha seguido.","🧠")
+]);
+pg("T","Lo que dejo atrás y lo que mantengo",[
+ T('<h2>Lo que dejo atrás y lo que mantengo</h2><p class="lead">Dejaste de ser estudiante, pero algunos hábitos siguen contigo. Unos te frenan; otros son oro.</p>'),
+ EX('<p><b>Dejo atrás:</b> <span class="exn">esperar a que alguien me diga qué hacer y estudiar solo para aprobar.</span></p><p><b>Mantengo:</b> <span class="exn">mi disciplina para cumplir fechas y mi costumbre de investigar antes de decidir.</span></p>'),
+ C(CH("t_suelto","Hábitos de estudiante que dejo atrás",["Esperar instrucciones para actuar","Hacer todo a última hora","Estudiar solo para aprobar","Postergar trámites","Compararme con otros","Esperar a “estar listo” para empezar"],true),Q("t_suelto2","Otros hábitos que dejo atrás")),
+ C(CH("t_mantengo","Hábitos que mantengo y llevo a mi carrera",["Cumplir fechas","Investigar antes de decidir","Pedir ayuda cuando la necesito","Aprender de las correcciones","Organizar mi tiempo","Terminar lo que empiezo"],true),Q("t_mantengo2","¿Qué estaba haciendo cuando más avanzaba? Eso también se queda"))
+]);
+pg("T","Mis caminos posibles",[
+ T('<h2>Mis caminos posibles</h2><p class="lead">Hay más de un camino para tu mejor año. Lee cada uno, califica cuánto te atrae y elige tu camino principal.</p>'),
+ C(T('<h3>🧭 Decide con 3 filtros</h3>'),LI(["<b>Energía:</b> ¿este camino me entusiasma o solo “debería” hacerlo?","<b>Sostenibilidad:</b> ¿lo puedo sostener con mi tiempo y mi dinero de hoy?","<b>Dirección:</b> ¿me acerca a mi punto B?"]),T('<p style="margin:6px 0 0;font-size:15px;font-weight:700;color:var(--soft)">El camino que pasa los 3 filtros es tu camino principal. Si dos empatan, elige el que puedas empezar esta semana.</p>')),
+ {t:"caminos"},
+ EX('<p class="exn">Diego le dio 5 estrellas a “Crecer donde estoy” y 4 a la maestría. Eligió crecer donde está, pidiendo el cambio al área de calidad, y dejó la maestría para el próximo año, cuando tenga más claro en qué especializarse.</p>'),
+ C(Q("t_cam_porque","¿Por qué eliges este camino ahora?","Porque…"),Q("t_cam_ya","¿Qué de lo que pide este camino ya tengo?","Ej.: conozco la empresa, tengo buenas evaluaciones…"))
+]);
+pg("T","Libérate de la comparación",[
+ T('<h2>Libérate: de la comparación a tu propio ritmo</h2>'),
+ QT("Tu camino no se mide con el de otros. Se mide con el de tu yo de ayer."),
+ T('<p class="lead">Las redes muestran el ascenso de tu compañero, no sus años de esfuerzo ni sus dudas. Compararte te quita energía; compararte contigo te la devuelve.</p>'),
+ EX('<p>“Me comparo con mi compañero que ya es jefe” → <span class="exn">Mi avance: hace un año estaba terminando la tesis; hoy tengo título, trabajo y un plan.</span></p>'),
+ C(R("t_comp","De la comparación a mi propio avance",["Me comparo con…","Mi propio avance es…"],{n:3,add:true}))
+]);
+pg("T","Diseña tu año",[
+ T('<h2>Diseña tu año</h2><p class="lead">Imagina que ya pasó un año y fue tu mejor año profesional. Mira hacia atrás y responde.</p>'),
+ EX('<p class="exn">Tendría que pasar que me colegie, que me certifique en una herramienta de calidad, que me conozcan en el área y que logre el cambio interno o un trabajo nuevo en calidad.</p><p><b>Mi porqué:</b> <span class="exn">quiero hacer un trabajo que me apasione y darle más estabilidad a mi familia.</span></p>'),
+ C(Q("t_quepasa","¿Qué tendría que pasar para que este sea mi mejor año profesional?"),Q("t_porque","Mi porqué: ¿para qué quiero lograrlo?","Cuando pierdas el ánimo, vuelve a leer esto"))
+]);
+pg("T","Mis 3 metas medibles",[
+ T('<h2>Mis 3 metas medibles del año</h2><p class="lead">Una meta sin fecha es un deseo. Escribe tus 3 metas tan claras que cualquiera pueda saber si las cumpliste.</p>'),
+ C(T('<h3>La fórmula de una meta medible</h3>'),LI(["<b>Qué:</b> un resultado concreto, no una intención (“conseguir”, “certificarme”, “ganar”, no “mejorar”).","<b>Para cuándo:</b> una fecha.","<b>Cómo sabré que lo logré:</b> una prueba que se pueda ver o contar."]),T('<p style="margin:8px 0 0;font-size:15px;font-weight:700;color:var(--soft)">❌ “Mejorar mi perfil profesional”  ✅ “Tener mi LinkedIn completo y 100 contactos del área de calidad al 30 de abril”.</p>')),
+ EX('<p><b>Meta 1:</b> <span class="exn">trabajar como analista de calidad · al 30 de noviembre · tengo el puesto (cambio interno o empresa nueva).</span></p><p><b>Meta 2:</b> <span class="exn">certificarme en una herramienta de calidad · al 31 de julio · tengo el certificado.</span></p><p><b>Meta 3:</b> <span class="exn">estar colegiado y con LinkedIn activo · al 31 de marzo · tengo mi número de colegiatura y publico 2 veces al mes.</span></p>'),
+ C(R("t_metas","Mis metas",["¿Qué voy a lograr?","¿Para cuándo?","¿Cómo sabré que lo logré?"],{fixed:["Meta 1 · la principal","Meta 2","Meta 3"],types:["text","date","text"],ph:["Resultado concreto","","Prueba visible"]}),{t:"metasCheck"}),
+ TIP("¿Aún no te titulas?","Tu título puede ser una de tus 3 metas. Escríbela igual de medible: “Sustentar y obtener mi título profesional · al 30 de setiembre · tengo mi diploma”. Divídela en hitos en el paso A como cualquier otra meta.","🎓"),
+ TIP("¿Por qué 3?","Una sola meta te deja sin plan B; diez metas te dispersan. Tres metas conectadas entre sí (por ejemplo: el puesto, la formación y la visibilidad) se empujan unas a otras.","🎯")
+]);
+pg("T","Mi compromiso firmado",[
+ T('<h2>Mi compromiso firmado</h2><p class="lead">Firmar algo cambia cómo lo vivimos. Lee tu compromiso, escribe tu nombre y márcalo.</p>'),
+ C(S("nombre","Mi nombre","Tu nombre completo")),
+ {t:"sign"},
+ TIP("Hazlo visible","Toma captura de tu compromiso y ponlo como fondo de pantalla o en tu escritorio.","📸")
+]);
+
+/* A */
+pg("A","Portada · Acciona y Avanza",[{t:"cover",L:"A",n:"Acciona y Avanza",q:"¿Cómo voy a llegar?",d:"Convierte tus metas en hitos, planes y hábitos. Aquí tu mejor año pasa del papel a tu semana.",time:"90 min",quote:["La más pequeña de las acciones es mejor que la mejor de las intenciones.",""]}]);
+pg("A","Cómo recorrer el paso Acciona y Avanza",[
+ T('<span class="kick"><b>A</b>Antes de empezar</span><h2>Cómo recorrer el paso Acciona y Avanza</h2><p class="lead">Aquí tu plan sale del papel. Este paso pesa más porque es el que convierte tus decisiones en resultados.</p>'),
+ C(T('<h3>🔍 Por qué importa</h3><p>La mayoría de planes no fracasan por falta de ganas, sino porque son demasiado grandes para la vida real.</p><p style="margin:0">Un plan que funciona cabe en tu semana, se revisa cada mes y celebra cada avance.</p>')),
+ FR([["Divide","Parte cada meta en hitos con fecha."],["Agenda","Pon bloques fijos en tu semana, como citas que no se cancelan."],["Ejecuta","Una acción concreta por cada bloque."],["Revisa","20 minutos al mes para ver qué funcionó y ajustar."],["Celebra","Cada hito cumplido tiene su recompensa."]]),
+ AHA("Tu agenda dice más de tus prioridades que tus palabras. Si no está en tu semana, todavía no es una prioridad."),
+ HK([["Si… entonces…","Decide antes cuándo y dónde vas a actuar: “Si son las 8 p. m. del martes, entonces abro mi curso”. Lo que decides antes no se negocia con el cansancio."],["La regla de los 2 minutos","Cuando no tengas ganas, comprométete solo a 2 minutos: abrir tu CV, leer una oferta. Empezar es lo más difícil; seguir es más fácil."],["Un compañero de avance","Cuéntale tus metas a alguien y repórtale tu avance cada 15 días. Saber que te van a preguntar cambia todo."],["Agrupa tareas parecidas","Postula a varias ofertas en un mismo bloque, en vez de una por día. Tu mente rinde más cuando no cambia de tarea a cada rato."]]),
+ ERR([["Planificar todo y no empezar nada","El plan perfecto no existe. Empieza con la primera semana y ajusta."],["Abandonar después de una mala semana","Una semana perdida no es un año perdido. Retoma con la acción más pequeña."]])
+]);
+pg("A","Mis hitos del año",[
+ T('<h2>Mis hitos del año</h2><p class="lead">Así planifica un gerente de proyectos: cada meta se divide en logros más pequeños con fecha. Esos logros son tus hitos.</p>'),
+ C(T('<h3>Cómo hacerlo</h3>'),LI(["Empieza por la fecha de tu meta y <b>retrocede</b>: ¿qué tiene que estar listo antes?","Escribe cada hito como un <b>logro terminado</b> (“CV actualizado”, no “trabajar en mi CV”).","Deja <b>colchón</b>: los procesos de selección, trámites y matrículas toman tiempo."])),
+ EX('<p><b>Meta 1 · Analista de calidad:</b> <span class="exn">CV y LinkedIn orientados a calidad (feb) · 10 conversaciones con gente del área (may) · Pedir el cambio interno o postular a 15 vacantes (ago) · Puesto logrado (nov).</span></p><p><b>Meta 2 · Certificación:</b> <span class="exn">Elegir la certificación (ene) · Matricularme (feb) · Aprobar el examen (jul).</span></p>'),
+ AHA("Una meta grande asusta. Un hito de este mes se puede hacer."),
+ {t:"hitosMetas"},
+ {t:"hitosCheck"}
+]);
+pg("A","Plan mensual",[
+ T('<h2>Plan mensual</h2><p class="lead">Divide la meta de cada mes en lo que entregas cada semana. Empieza con los próximos meses y agrega los que necesites.</p>'),
+ EX('<p><b>Meta del mes 1:</b> <span class="exn">CV y LinkedIn orientados a calidad.</span></p><p class="exn">Semana 1: revisar 5 ofertas de analista de calidad · Semana 2: reescribir mi CV · Semana 3: foto, titular y “Acerca de” de LinkedIn · Semana 4: conectar con 20 personas del área.</p>'),
+ TIP("Tú decides cuántos meses planificar","Hay quienes prefieren ver los próximos 2 meses y quienes quieren ver el año completo. Empieza con lo que tienes claro y vuelve aquí cada mes para agregar el siguiente.","🗓"),
+ {t:"months"}
+]);
+pg("A","Plan semanal",[
+ T('<h2>Plan semanal</h2><p class="lead">Aquí tu crecimiento entra a tu agenda. Cada bloque tiene hora y una tarea concreta, con verbo: postular, escribir, estudiar, llamar.</p>'),
+ C(T('<h3>3 tipos de bloques</h3><p style="margin:0"><span class="time">🔎 Buscar trabajo o un cambio</span><span class="time">📚 Formarme</span><span class="time">📈 Crecer y hacerme visible</span></p><p style="margin:8px 0 0;font-size:15px">Reparte tus horas entre los que necesite tu camino. No todos tienen que estar cada semana.</p>')),
+ EX('<p class="exn">Mar 8–9 p. m.: 📚 módulo 2 del curso · Jue 8–9 p. m.: 📈 escribir a 2 personas del área · Sáb 9–12: 🔎 adaptar el CV y postular a 3 ofertas.</p>'),
+ C(R("a_sem","Mi semana tipo",["Bloque (hora)","Tarea concreta"],{fixed:["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"],ph:["Ej.: 8–9 p. m.","Ej.: postular a 3 ofertas"]})),
+ TIP("Tarea concreta vs. tarea vaga","❌ “Buscar trabajo”  ✅ “Postular a 3 ofertas de analista de calidad con mi CV adaptado”. Si no sabes cuándo terminaste, la tarea es vaga.","🎯")
+]);
+pg("A","Plan diario",[
+ T('<h2>Plan diario</h2><p class="lead">Cada día de crecimiento se resume en una sola línea: la acción de hoy. Si la cumples, ganaste el día.</p>'),
+ EX('<p class="exn">Martes: terminar el módulo 2 ✅ · Jueves: escribir a Carla, de calidad ✅ · Sábado: postular a 3 ofertas 🟡 (postulé a 2).</p>'),
+ C(R("a_dia","Mi registro diario",["Día o fecha","Mi acción de hoy","¿La hice?"],{n:7,add:true,types:["text","text","sel"],opts:["","✅ Sí","🟡 A medias","❌ No"],ph:["Ej.: martes","Ej.: escribir a 2 contactos",""]})),
+ TIP("No rompas la cadena","No importa si un día solo avanzas 15 minutos. Lo que importa es no pasar una semana entera sin moverte hacia tus metas.","🔗")
+]);
+pg("A","Hábitos profesionales",[
+ T('<h2>Hábitos profesionales</h2><p class="lead">Las metas se logran una vez; los hábitos te hacen crecer todos los años. Elige los que vas a practicar.</p>'),
+ C(T('<h3>⚡ Tu plan si… entonces…</h3><p style="margin:0">Escribe cuándo y dónde vas a actuar. Así no dependes de las ganas del momento.</p>'),S("a_si","Si…, entonces…","Ej.: Si es martes a las 8 p. m., entonces abro mi curso en mi escritorio")),
+ C(CK("a_hab","Mis hábitos profesionales",["📚 Aprender algo de mi área 30 minutos por semana","🤝 Escribir a 1 contacto por semana (sin pedir nada, solo conectar)","📄 Actualizar mi CV y LinkedIn una vez al mes","✍️ Anotar mis logros cada viernes en un “diario de logros”","💬 Comentar o publicar en LinkedIn 2 veces al mes","📰 Leer noticias de mi sector una vez por semana","🧘 Proteger mi descanso y mi energía"])),
+ C(T('<h3>El hábito secreto: tu diario de logros</h3><p>Cada viernes, anota en una línea qué lograste esa semana, con números si puedes. Cuando actualices tu CV, pidas un aumento o tengas una entrevista, ya tendrás tus ejemplos listos.</p>'),S("a_logro","Mi primer logro para el diario","Ej.: reduje en 15 % los reprocesos de mi línea")),
+ EX('<p class="exn">Diego eligió: aprender 30 minutos por semana, 1 contacto por semana y su diario de logros. Su primer logro: “Propuse un registro de fallas que mi jefe adoptó en la línea 2”.</p>')
+]);
+pg("A","Mi tablero de avance",[
+ T('<h2>Mi tablero de avance</h2><p class="lead">Un semáforo por cada meta. Actualízalo una vez al mes y mira cómo cambian los colores.</p>'),
+ {t:"tablero"},
+ {t:"semaforo"},
+ EX('<p class="exn">Mes 3: 🟡 Meta 1 (ya hablé con 4 personas del área) · 🟢 Meta 2 (matriculado y al día) · 🟢 Meta 3 (colegiado ✓).</p>')
+]);
+pg("A","Revisión mensual",[
+ T('<h2>Revisión mensual</h2><p class="lead">Todo proyecto se revisa y se ajusta. Dedica 20 minutos al final de cada mes a estas preguntas.</p>'),
+ EX('<p><b>Avancé:</b> <span class="exn">terminé mi CV y LinkedIn, y conecté con 25 personas.</span></p><p><b>Me frenó:</b> <span class="exn">dos semanas de inventario en el trabajo.</span></p><p><b>Ajusto:</b> <span class="exn">en semanas pesadas, solo el bloque del sábado; las conversaciones pasan al próximo mes.</span></p>'),
+ C(CH("a_rev_sent","¿Cómo me siento con mi avance este mes?",["😟 Me atrasé","😐 Avancé poco","🙂 Cumplí casi todo","🤩 Cumplí todo"]),Q("a_rev1","¿Qué avancé?"),Q("a_rev2","¿Qué me frenó?"),Q("a_rev3","¿Qué ajusto para el próximo mes?")),
+ TIP("Hack: ponle día fijo","Elige un día fijo para tu revisión, por ejemplo el último domingo de cada mes, y agéndalo ya para todo el año. Lo que tiene fecha, sucede.","📆"),
+ TIP("Ajustar no es fracasar","Un plan que se ajusta es un plan vivo. Cambia las tareas cuando haga falta; tus metas se mantienen salvo que de verdad cambie tu situación.","🛠")
+]);
+pg("A","Plan B",[
+ T('<h2>Plan B: qué hago si…</h2><p class="lead">Los imprevistos van a llegar. Tenerlos pensados antes evita que un mal mes se convierta en un año perdido.</p>'),
+ AHA("Los planes que funcionan no son los que nunca fallan, sino los que se recuperan rápido."),
+ {t:"planb"},
+ C(Q("a_planb","Mi plan B personal","Si me pasa ___, voy a ___"))
+]);
+pg("A","Celebra con gratitud",[
+ T('<h2>Celebra con gratitud</h2><p class="lead">Celebrar tus victorias valida tu trabajo. Ponle una recompensa a cada hito: tu cerebro aprende que avanzar se siente bien.</p>'),
+ EX('<p class="exn">LinkedIn listo → cena con mi pareja · Certificado aprobado → zapatillas nuevas · Puesto de analista → viaje de fin de semana con mi familia.</p>'),
+ C(R("a_premio","Mis recompensas",["Hito","Mi recompensa"],{n:4,add:true,ph:["Ej.: CV y LinkedIn listos","Ej.: una cena especial"]}),Q("a_gracias","Hoy agradezco…","A las personas que te apoyan, a ti por no rendirte…")),
+ TIP("Recompensas que suman","Elige premios que no saboteen tus metas: una salida, algo que te guste, un día de descanso planificado.","🎁")
+]);
+
+/* CIERRE */
+pg("C","Mi plan en una página",[{t:"summary"}]);
+pg("C","Mensaje final",[
+ T('<span class="kick"><b>💛</b>Mensaje final</span><h2>Hay muchos caminos para llegar al éxito, y todos pasan por ti</h2>'),
+ T('<p class="lead">Llegaste al final de esta guía, y eso ya dice mucho de ti.</p><p>Ahora tienes algo que muchos profesionales no tienen: <b>claridad</b>. Sabes lo que vales, dónde estás, qué camino eliges, cuáles son tus metas y qué hacer cada semana.</p><p>Habrá meses buenos y meses difíciles. En los difíciles, vuelve a tu porqué, relee tu inventario de logros y haz la acción más pequeña. Tu mejor año no se construye en un día: se construye una semana a la vez.</p><p>Ya demostraste con tu carrera que eres capaz de terminar lo que empiezas. Ahora te toca confiar en tu plan.</p>'),
+ QT("¡Vive tu vida de éxito en tus propios términos!"),
+ T('<p class="hand" style="font-size:30px;color:var(--tq);text-align:right">Sandra</p>')
+]);
+pg("C","Sigue creciendo",[
+ T('<span class="kick"><b>🌱</b>Tu siguiente paso</span><h2>Esto recién empieza</h2><p class="lead">Tu plan está listo. Para que no se quede en el papel, rodéate de ideas, herramientas y personas que también quieren crecer.</p>'),
+ {t:"nextSteps"},
+ {t:"home"}
+]);
+
+/* ---------- utilidades ---------- */
+const avg=()=>D.wheel.reduce((a,b)=>a+b,0)/8;
+const low=()=>{let m=0;D.wheel.forEach((x,i)=>{if(x<D.wheel[m])m=i});return m};
+const high=()=>{let m=0;D.wheel.forEach((x,i)=>{if(x>D.wheel[m])m=i});return m};
+const low2=()=>D.wheel.map((x,i)=>[x,i]).sort((a,b)=>a[0]-b[0]).slice(0,2).map(x=>x[1]);
+const stage=a=>a<4?"construyendo tus bases":a<=7?"en pleno despegue":"listo para el gran salto";
+const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
+const parseD=s=>{const[y,m,d]=String(s).split("-").map(Number);return new Date(y,m-1,d)};
+const fmtD=s=>s?parseD(s).toLocaleDateString("es-PE",{day:"numeric",month:"long",year:"numeric"}):"";
+const v=id=>(D[id]||"").toString().trim();
+const metas=()=>[0,1,2].map(i=>{const r=(D.t_metas||[])[i]||[];return{q:(r[0]||"").trim(),f:r[1]||"",c:(r[2]||"").trim()}});
+const metaName=i=>metas()[i].q||("Meta "+(i+1));
+const camSel=()=>Number.isInteger(D.camSel)?CAMINOS[D.camSel]:null;
+
+function radar(){
+ const c=180,Rr=110,pt=(i,r)=>{const a=-Math.PI/2+i*Math.PI/4;return[c+r*Math.cos(a),c+r*Math.sin(a)]};let g="";
+ [2,4,6,8,10].forEach(k=>g+=`<polygon points="${SHORT.map((_,i)=>pt(i,Rr*k/10).join(",")).join(" ")}" fill="${k%4?"none":"#FFF8E7"}" stroke="#eadfca"/>`);
+ SHORT.forEach((_,i)=>{const[x,y]=pt(i,Rr);g+=`<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" stroke="#eadfca"/>`});
+ g+=`<polygon points="${D.wheel.map((s,i)=>pt(i,Rr*s/10).join(",")).join(" ")}" fill="rgba(27,156,156,.28)" stroke="#1B9C9C" stroke-width="3" stroke-linejoin="round"/>`;
+ const lo=low();
+ D.wheel.forEach((s,i)=>{const[x,y]=pt(i,Rr*s/10);g+=`<circle cx="${x}" cy="${y}" r="5.5" fill="${i===lo?"#F5A623":"#1B9C9C"}" stroke="#fff" stroke-width="2"/>`});
+ SHORT.forEach((n,i)=>{const[x,y]=pt(i,Rr+30);const a=Math.abs(x-c)<8?"middle":x>c?"start":"end";const dx=a==="start"?-12:a==="end"?12:0;
+  g+=`<text x="${x+dx}" y="${y}" text-anchor="${a}" font-family="Nunito" font-weight="800" font-size="13" fill="${i===lo?"#c9830f":"#16324F"}">${n}</text><text x="${x+dx}" y="${y+16}" text-anchor="${a}" font-family="Baloo 2" font-weight="800" font-size="15" fill="#1B9C9C">${D.wheel[i]}</text>`});
+ return `<svg viewBox="-20 -6 400 380" role="img" aria-label="Rueda de mi vida profesional">${g}</svg>`;
+}
+const readTxt=()=>`Promedio <b>${avg().toFixed(1)}</b>/10 · Estás <b>${stage(avg())}</b> · Tu área más baja: <b>${AREAS[low()]}</b>`;
+
+/* ---------- render de bloques ---------- */
+function rowsHTML(b){
+ const fixed=b.fixed, n=fixed?fixed.length:Math.max(b.n||3,(D[b.id]||[]).length);
+ const data=D[b.id]||[], types=b.types||b.cols.map(()=>"text");
+ let h=`<div class="ql">${b.l}${b.hint?`<span class="hint">${b.hint}</span>`:""}</div><div class="rows">`;
+ for(let r=0;r<n;r++){
+  h+=`<div class="row g2" style="--n:${b.cols.length}">${fixed?`<div class="lab">${fixed[r]}</div>`:""}`;
+  b.cols.forEach((c,ci)=>{const val=(data[r]||[])[ci]??"",ty=types[ci],ph=b.ph?.[ci]||"",ar=`aria-label="${esc((fixed?fixed[r]+" · ":"")+c)}"`,at=`data-rk="${b.id}" data-r="${r}" data-c="${ci}" ${ar}`;
+   h+=`<div><div class="cl">${c}</div>`;
+   if(ty==="sel")h+=`<select ${at}>${b.opts.map(o=>`<option${o===val?" selected":""}>${o}</option>`).join("")}</select>`;
+   else h+=`<input type="${ty==="num"?"number":ty==="date"?"date":"text"}" ${ty==="num"?'min="0" inputmode="numeric"':""} value="${esc(val)}" placeholder="${esc(ph)}" ${at}>`;
+   h+=`</div>`});
+  h+=`</div>`;
+ }
+ h+=`</div>${b.add?`<button class="add" data-add="${b.id}" data-n="${b.n||3}" style="margin-top:10px;width:100%">＋ Agregar fila</button>`:""}`;
+ return h;
+}
+function blk(b){
+ switch(b.t){
+ case"txt":return b.h;
+ case"tip":return `<div class="tip"><div class="ic">${b.ic}</div><div><b>${b.b}</b><p>${b.h}</p></div></div>`;
+ case"ex":return `<details class="ex"><summary><span>👀</span>Ver el ejemplo de Diego</summary><div class="body"><p style="font-size:13px;color:var(--soft);font-weight:700">Ejemplo resuelto</p>${b.h}</div></details>`;
+ case"quote":return `<div class="quote">${b.h}${b.a?`<small>— ${b.a}</small>`:""}</div>`;
+ case"card":return `<div class="card">${b.b.map(blk).join("")}</div>`;
+ case"q":return `<label class="q" for="f_${b.id}">${b.l}${b.hint?`<span class="hint">${b.hint}</span>`:""}</label><textarea id="f_${b.id}" data-k="${b.id}" placeholder="${esc(b.ph)}">${esc(D[b.id]||"")}</textarea>`;
+ case"s":return `<label class="q" for="f_${b.id}">${b.l}${b.hint?`<span class="hint">${b.hint}</span>`:""}</label><input type="text" id="f_${b.id}" data-k="${b.id}" placeholder="${esc(b.ph)}" value="${esc(D[b.id]||"")}">`;
+ case"chips":{const cur=D[b.id]||(b.multi?[]:"");return `<div class="ql">${b.l}</div><div class="chips" data-ch="${b.id}" data-multi="${b.multi?1:0}">${b.o.map(o=>`<button class="chip${(b.multi?cur.includes(o):cur===o)?" on":""}">${o}</button>`).join("")}</div>`}
+ case"check":{const cur=D[b.id]||[];return `<div class="ql">${b.l}</div>${b.o.map(o=>`<label class="cb"><input type="checkbox" data-cb="${b.id}" value="${esc(o)}"${cur.includes(o)?" checked":""}>${o}</label>`).join("")}`}
+ case"rows":return rowsHTML(b);
+ case"portada":return `<div class="portada"><span class="seal"><b>R</b>Basado en el método RUTA</span><h1>Mi mejor año <em>profesional</em></h1><p class="sub">Diséñalo en 4 pasos y hazlo realidad</p>${MAP}<button class="btn" data-next>Empezar →</button><p class="foot" style="margin-top:14px">${BRAND}</p></div>`;
+ case"cover":return `<div class="cover"><span class="kick"><b>${b.L}</b>Paso ${"RUTA".indexOf(b.L)+1} de 4</span><div class="big">${b.L}</div><h2>${b.n}</h2><p class="qq">${b.q}</p><p class="lead">${b.d}</p><span class="time">⏱ ${b.time}</span><div class="quote" style="text-align:left;margin-top:26px">${b.quote[0]}${b.quote[1]?`<small>— ${b.quote[1]}</small>`:""}</div></div>`;
+ case"rutaTable":return [["R","Reconoce","¿Dónde estoy?","Lo que lograste en tu carrera, tus fortalezas y lo que aprendiste."],["U","Ubica","¿A dónde quiero llegar?","Tu situación en cada área profesional, tu tiempo real, tu punto A y tu punto B."],["T","Transforma","¿Qué tengo que cambiar?","Creencias y hábitos que frenan tu carrera, el camino que eliges y tus 3 metas medibles."],["A","Acciona y Avanza","¿Cómo voy a llegar?","Hitos, planes mes a mes, semana a semana y día a día, hábitos, revisión y celebración."]].map(r=>`<div class="bcard"><b>${r[0]} · ${r[1]}</b><p><b style="display:inline;font:800 15px Nunito;color:var(--tq)">${r[2]}</b> ${r[3]}</p></div>`).join("");
+ case"wheel":return `<div class="card"><div class="radar" id="radar">${radar()}</div><p class="read" id="read">${readTxt()}</p></div><div class="card"><div class="scale"><span>1 = muy lejos de lo que quiero</span><span>10 = tal como lo quiero</span></div><div class="parts">${AREAS.map((p,i)=>`<label class="part"><span>${p}</span><output id="o${i}">${D.wheel[i]}</output><input type="range" min="1" max="10" value="${D.wheel[i]}" data-w="${i}" style="--p:${(D.wheel[i]-1)/9*100}%" aria-label="${p}"></label>`).join("")}</div></div>`;
+ case"wheelMini":return `<div class="card"><div class="radar">${radar()}</div><p class="read">${readTxt()}</p></div>`;
+ case"leverage":{const l=low2(),hi=high();return `<div class="card"><h3>Lo que dice tu rueda</h3><div class="bcard" style="border-color:var(--gd)"><b>🔑 Tus áreas más bajas: ${AREAS[l[0]]} y ${AREAS[l[1]]}</b><p>${AREA_TIP[l[0]]}</p></div><div class="bcard"><b>💪 Tu área más fuerte: ${AREAS[hi]}</b><p>Úsala como apoyo: lo que ya funciona bien te da confianza y recursos para mejorar lo demás.</p></div></div>`}
+ case"forWho":return `<div class="card"><h3>Esta guía es para ti si…</h3><div class="bcard"><b>🎓 Ya te titulaste</b><p>Hace poco o hace años, y quieres que tu título se convierta en resultados.</p></div><div class="bcard" style="border-color:var(--gd)"><b>📜 Egresaste y aún no te titulas</b><p>Terminaste la universidad y quieres ordenar tu carrera, incluida tu titulación.</p></div><div class="bcard"><b>💼 Eres profesional y quieres crecer</b><p>Sientes que tu carrera no avanza como esperabas y quieres un plan.</p></div></div>`;
+ case"hours":return `<div class="calc" id="hoursCalc"></div>`;
+ case"skills":{const cur=D.r_skills||[];return `<div class="card"><div class="ql" style="margin-top:0">En mi tesis, trabajos de investigación o proyectos…<span class="hint">¿Aún no haces tu tesis? Marca lo que hiciste en tus cursos, prácticas o trabajos grupales.</span></div>${SKILLS.map((s,i)=>`<label class="cb"><input type="checkbox" data-sk="${i}"${cur.includes(i)?" checked":""}><span>${s[0]}<span class="mini">→ ${s[1]}</span></span></label>`).join("")}<div class="cvOut" id="cvOut"></div><div class="btns noprint"><button class="btn ghost" id="copyCV">📋 Copiar mis frases para el CV</button></div><p class="ok" id="okCV"></p></div>`}
+ case"caminos":return `<div id="camBox">${camHTML()}</div>`;
+ case"metasCheck":return `<div id="metasW"></div>`;
+ case"sign":return `<div class="sign" id="signBox"></div><label class="cb"><input type="checkbox" id="signOk"${D.signOk?" checked":""}>Leí mi compromiso y me comprometo</label>`;
+ case"hitosMetas":return [0,1,2].map(i=>blk(C(T(`<h3>🚩 ${esc(metaName(i))}</h3>${metas()[i].f?`<p style="margin:-4px 0 0;font-weight:700;color:var(--soft);font-size:15px">Fecha de la meta: ${fmtD(metas()[i].f)}</p>`:""}`),R("a_h"+i,"Hitos de esta meta",["Hito (logro terminado)","Fecha"],{n:3,add:true,types:["text","date"],ph:["Ej.: CV actualizado",""]})))).join("")+(metas().every(m=>!m.q)?`<div class="warn">Aún no escribes tus metas. Ve a “Mis 3 metas medibles” en el paso T y vuelve aquí.</div>`:"");
+ case"hitosCheck":return `<div id="hitosW"></div>`;
+ case"tablero":return blk(C(R("a_sema","Semáforo de mis metas",["Estado","¿Qué sigue?"],{fixed:[0,1,2].map(metaName),types:["sel","text"],opts:["","🔴 Sin empezar","🟡 En proceso","🟢 Lograda o al día"],ph:["","Siguiente acción"]})));
+ case"semaforo":return `<div class="calc" id="semCalc"></div>`;
+ case"planb":return [["No me llaman de mis postulaciones","Postula a menos ofertas, pero mejor: adapta tu CV a cada una con las palabras clave del aviso y busca a alguien dentro de la empresa que te pueda recomendar."],["Me rechazaron en una entrevista","Un “no” es información. Anota las preguntas que más te costaron, prepara tus respuestas con ejemplos y, si puedes, pide retroalimentación."],["Cambió mi situación (perdí el trabajo, me mudé, una emergencia)","Pausa sin culpa. Vuelve a tu rueda, cuida primero tus ingresos y tu bienestar, y ajusta las fechas de tus metas."],["No tengo dinero para la maestría o el curso","Busca becas, cursos gratuitos con certificado o beneficios de tu empleador. Si toca postergar, ponle una nueva fecha: postergar no es abandonar."],["Perdí la motivación","Relee tu porqué y tu inventario de logros. Haz solo la acción más pequeña del día: el ánimo llega después de empezar."],["Me comparo con otros y me frustro","Vuelve a tu punto A. Compara tu avance con el tuyo del mes pasado, no con lo que otros muestran en redes."]].map(r=>`<div class="bcard"><b>Si… ${r[0].charAt(0).toLowerCase()+r[0].slice(1)}</b><p>${r[1]}</p></div>`).join("");
+ case"summary":return summaryHTML();
+ case"months":{const N=D.a_mesN||3;let h="";for(let m=1;m<=N;m++)h+=blk(C(T('<h3>Mes '+m+'</h3>'),S("a_mes"+m,"Meta del mes "+m,"Ej.: CV y LinkedIn listos"),R("a_mes"+m+"s","Lo que entrego cada semana",["Entregable"],{fixed:["Semana 1","Semana 2","Semana 3","Semana 4"]})));return h+`<div class="btns"><button class="btn ghost" data-mes="1">＋ Agregar otro mes</button>${N>1?`<button class="pb prev" style="margin:0 auto" data-mes="-1">Quitar el mes ${N}</button>`:""}</div>`}
+ case"nextSteps":return `<div class="next2"><div class="nc"><div class="e">🚀</div><div><small>Para seguir creciendo</small><h3>${BRAND}</h3><p>Mi espacio de desarrollo personal y profesional: productividad, metas y crecimiento para que tu título se convierta en resultados, año tras año.</p></div></div><div class="nc"><div class="e">🔄</div><div><small>Tu ritual anual</small><h3>Vuelve a esta guía cada año</h3><p>Al terminar tu año, recorre otra vez la RUTA: reconoce lo que lograste, ubica tu nuevo punto A y diseña tu siguiente mejor año.</p></div></div></div>`;
+ case"aha":return `<div class="aha"><span>💥 Momento ajá</span><p>${b.h}</p></div>`;
+ case"hacks":return `<div class="card"><h3>⚡ Hacks que funcionan</h3>${b.a.map(x=>`<div class="hk"><b>${x[0]}</b><p>${x[1]}</p></div>`).join("")}</div>`;
+ case"frame":return `<div class="card"><h3>🧭 Tu marco de acción</h3><div class="frame">${b.a.map((x,i)=>`<div class="fs"><i>${i+1}</i><div><b>${x[0]}</b><p>${x[1]}</p></div></div>`).join("")}</div></div>`;
+ case"errs":return `<div class="card"><h3>🚫 Errores comunes en este paso</h3>${b.a.map(x=>`<div class="er"><b>${x[0]}</b><p>${x[1]}</p></div>`).join("")}</div>`;
+ case"pitch":return `<div class="pitch" id="pitchOut"></div>`;
+ case"home":return `<button class="btn ghost" data-home style="margin-top:20px">🏠 Volver al inicio</button>`;
+ }
+ return "";
+}
+function camHTML(){
+ return CAMINOS.map((c,i)=>{const r=D.cam[i]||0;return `<div class="cam${D.camSel===i?" on":""}"><div class="hd"><i>${c.i}</i><div><b>${c.n}</b><small>${c.s}</small></div></div><div class="bd"><div><em>👍</em><span><b>A favor:</b> ${c.pro}</span></div><div><em>⚠️</em><span><b>En contra:</b> ${c.con}</span></div><div><em>🧭</em><span><b>Lo que pide:</b> ${c.pide}</span></div><div class="stars"><span>¿Cuánto me atrae?</span>${[1,2,3,4,5].map(k=>`<button class="star${k<=r?" on":""}" data-star="${i}" data-v="${k}" aria-label="${k} de 5">★</button>`).join("")}</div><button class="pick" data-pick="${i}">${D.camSel===i?"✓ Mi camino principal":"Elegir como mi camino"}</button></div></div>`}).join("")+(camSel()?`<div class="calc"><strong>${camSel().i}</strong><span>Tu camino principal este año: ${camSel().n}</span></div>`:"");
+}
+
+const MAP=`<div class="map" aria-hidden="true"><svg viewBox="0 0 520 300"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3F4F3"/><stop offset="1" stop-color="#FFF8E7"/></linearGradient><filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="3" flood-color="#16324F" flood-opacity=".18"/></filter></defs><rect width="520" height="300" rx="24" fill="url(#sky)"/><g fill="#F5A623" opacity=".55"><path d="M90 40 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4z"/><path d="M250 60 l3 6 6 3 -6 3 -3 6 -3 -6 -6 -3 6 -3z"/><path d="M360 30 l3 6 6 3 -6 3 -3 6 -3 -6 -6 -3 6 -3z"/></g><path d="M0 230 Q120 190 240 225 T520 210 V300 H0Z" fill="#cfece9"/><path d="M0 255 Q140 230 280 260 T520 250 V300 H0Z" fill="#b5e0dc"/><path d="M40 262 C110 262 90 170 170 170 S240 250 300 200 S350 90 420 110 S470 70 470 64" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round"/><path d="M40 262 C110 262 90 170 170 170 S240 250 300 200 S350 90 420 110 S470 70 470 64" fill="none" stroke="#F5A623" stroke-width="3" stroke-dasharray="9 9" stroke-linecap="round"/><g transform="translate(14 226)" filter="url(#sh)"><path d="M0 8 L24 0 L48 8 L24 16Z" fill="#16324F"/><path d="M10 12 v9 q14 8 28 0 v-9 l-14 5Z" fill="#16324F"/><path d="M44 9 v12" stroke="#F5A623" stroke-width="2.5"/></g><text x="40" y="216" font-family="Caveat" font-weight="700" font-size="17" fill="#16324F" text-anchor="middle">Tu título</text><g font-family="Baloo 2" font-weight="800" font-size="22" text-anchor="middle" filter="url(#sh)"><circle cx="100" cy="226" r="22" fill="#1B9C9C"/><text x="100" y="234" fill="#fff">R</text><circle cx="185" cy="175" r="22" fill="#1B9C9C"/><text x="185" y="183" fill="#fff">U</text><circle cx="300" cy="200" r="22" fill="#1B9C9C"/><text x="300" y="208" fill="#fff">T</text><circle cx="398" cy="108" r="22" fill="#1B9C9C"/><text x="398" y="116" fill="#fff">A</text></g><g font-family="Nunito" font-weight="800" font-size="13" fill="#16324F" text-anchor="middle"><text x="112" y="275">Reconoce</text><text x="185" y="140">Ubica</text><text x="300" y="242">Transforma</text><text x="380" y="150">Acciona</text></g><g filter="url(#sh)"><line x1="470" y1="66" x2="470" y2="18" stroke="#16324F" stroke-width="4" stroke-linecap="round"/><path d="M472 20 L504 30 L472 42Z" fill="#F5A623"/></g><g transform="translate(470 82)" filter="url(#sh)"><path d="M0 -13 l3.8 7.8 8.6 1.2 -6.2 6 1.5 8.6 -7.7 -4.1 -7.7 4.1 1.5 -8.6 -6.2 -6 8.6 -1.2z" fill="#F5A623"/></g><text x="452" y="128" font-family="Caveat" font-weight="700" font-size="19" fill="#16324F" text-anchor="middle">¡Mi mejor año!</text></svg></div>`;
+
+/* ---------- partes dinámicas ---------- */
+function hoursUpd(){const el=$("hoursCalc");if(!el)return;const t=(D.u_roles||[]).reduce((a,r)=>a+(parseFloat((r||[])[0])||0),0);const left=168-t;
+ el.innerHTML=`<strong>${left}</strong><span>horas libres a la semana (de 168) después de tus roles. ${t>0?(left<5?"Tu semana está muy llena: busca bloques cortos o algo que puedas soltar.":"De ahí sale el tiempo para tu crecimiento."):"Completa tus horas para calcularlo."}</span>`}
+function cvUpd(){const el=$("cvOut");if(!el)return;const s=(D.r_skills||[]).map(i=>SKILLS[i][1]);
+ el.innerHTML=`<h3>✨ Mis frases para el CV y LinkedIn</h3>${s.length?`<ul>${s.map(x=>`<li>${x}</li>`).join("")}</ul>`:`<p class="empty" style="margin:0">Marca arriba lo que hiciste y aquí aparecerán tus frases.</p>`}`}
+function metasUpd(){const el=$("metasW");if(!el)return;const m=metas(),w=[];
+ m.forEach((x,i)=>{if(x.q&&/^(mejorar|aprender|buscar|intentar|tratar)/i.test(x.q))w.push(`Meta ${i+1}: empieza con un verbo de resultado (“conseguir”, “terminar”, “certificarme”, “ganar”) en vez de “${x.q.split(" ")[0].toLowerCase()}”.`);if(x.q&&!x.f)w.push(`Meta ${i+1}: ponle fecha.`);if(x.f&&parseD(x.f)<today())w.push(`Meta ${i+1}: la fecha ya pasó.`)});
+ const ok=m.filter(x=>x.q&&x.f&&x.c).length;
+ el.innerHTML=w.map(x=>`<div class="warn">${x}</div>`).join("")+(ok?`<div class="calc"><strong>${ok}/3</strong><span>metas completas, con qué, cuándo y cómo sabrás que lo lograste.</span></div>`:"")}
+function signUpd(){const el=$("signBox");if(!el)return;const n=v("nombre"),m=metas().filter(x=>x.q),h=D.u_horas,c=camSel();
+ el.innerHTML=`<p>Yo, <mark>${esc(n||"tu nombre")}</mark>, me comprometo a hacer de este mi mejor año profesional${c?`, siguiendo el camino de <mark>${esc(c.n.toLowerCase())}</mark>`:""}.</p><p>Mis metas son:</p><ol style="margin:0 0 10px;padding-left:22px">${m.length?m.map(x=>`<li><mark>${esc(x.q)}</mark>${x.f?` · ${fmtD(x.f)}`:""}</li>`).join(""):"<li><mark>escribe tus 3 metas en la página anterior</mark></li>"}</ol><p>Voy a dedicarle <mark>${esc(h||"mis horas")}</mark> cada semana a mi crecimiento.</p><p>Cuando me atrase, no me rendiré: ajustaré mi plan y seguiré avanzando.</p><p style="margin-top:18px">Firma: <span class="f">${D.signOk&&n?esc(n):"&nbsp;"}</span></p><p style="font-size:14px;color:var(--soft)">${today().toLocaleDateString("es-PE",{day:"numeric",month:"long",year:"numeric"})}</p>`}
+function hitosUpd(){const el=$("hitosW");if(!el)return;const msg=[];let any=false;
+ [0,1,2].forEach(i=>{const mf=metas()[i].f;(D["a_h"+i]||[]).forEach(r=>{const d=(r||[])[1];if(!d)return;any=true;if(parseD(d)<today())msg.push(`En “${esc(metaName(i))}” hay un hito con fecha pasada.`);if(mf&&parseD(d)>parseD(mf))msg.push(`En “${esc(metaName(i))}” hay un hito después de la fecha de la meta.`)})});
+ el.innerHTML=[...new Set(msg)].map(x=>`<div class="warn">${x}</div>`).join("")||(any?`<div class="calc"><strong>✓</strong><span>Tus hitos están dentro de las fechas de tus metas. ¡Ese es tu camino!</span></div>`:"")}
+function semUpd(){const el=$("semCalc");if(!el)return;const s=(D.a_sema||[]).map(r=>(r||[])[0]||"");const g=s.filter(x=>x.includes("🟢")).length,y=s.filter(x=>x.includes("🟡")).length,r=s.filter(x=>x.includes("🔴")).length;
+ el.innerHTML=`<strong>${g}/3</strong><span>metas logradas o al día · ${y} en proceso · ${r} sin empezar</span>`}
+function pitchTxt(){const a=["r_p1","r_p2","r_p3","r_p4"].map(v).filter(Boolean).map(x=>x.replace(/[.\s]+$/,""));return a.length?a.join(". ")+".":""}
+function pitchUpd(){const el=$("pitchOut");if(!el)return;const t=pitchTxt();el.innerHTML=`<small>🎙 Así suena tu presentación</small><p>${t?"“"+esc(t)+"”":'<span class="empty">Completa las 4 piezas y aquí aparecerá tu presentación.</span>'}</p>`}
+function refresh(){pitchUpd();hoursUpd();cvUpd();metasUpd();signUpd();hitosUpd();semUpd()}
+
+/* ---------- resumen ---------- */
+function tbl(id,heads,fixed){const rows=(D[id]||[]).map((r,i)=>[fixed?fixed[i]:null,...(r||[])]).filter(r=>r.slice(1).some(x=>x&&String(x).trim()));
+ if(!rows.length)return `<p class="empty">Aún no lo completas.</p>`;
+ return `<table><thead><tr>${heads.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.filter((x,i)=>fixed||i>0).map(x=>`<td>${esc(/^\d{4}-\d\d-\d\d$/.test(x)?fmtD(x):x)}</td>`).join("")}</tr>`).join("")}</tbody></table>`}
+function summaryHTML(){
+ const m=metas().filter(x=>x.q),cre=(D.t_creencias||[]).map(r=>(r||[])[0]).filter(Boolean),c=camSel(),hab=D.a_hab||[],sk=(D.r_skills||[]).map(i=>SKILLS[i][1]);
+ return `<div class="sum"><span class="kick noprint"><b>📄</b>Tu resumen</span><h2>Mi plan en una página</h2><p class="lead">${v("nombre")?esc(v("nombre"))+", aquí":"Aquí"} está todo lo que construiste. Imprímelo o cópialo y tenlo a la vista.</p>
+ <div class="goalBox"><small>⭐ Mis metas para mi mejor año profesional</small>${m.length?`<ol>${m.map(x=>`<li>${esc(x.q)}${x.f?` · ${fmtD(x.f)}`:""}${x.c?`<br><span style="font-weight:600;font-size:14px;opacity:.9">Lo sabré cuando: ${esc(x.c)}</span>`:""}</li>`).join("")}</ol>`:`<strong>Completa tus 3 metas en el paso T</strong>`}<p style="margin:10px 0 0;font-weight:600">${c?c.i+" Mi camino: "+esc(c.n)+" · ":""}${D.u_horas?esc(D.u_horas)+" por semana":"Define tus horas semanales"}</p></div>
+ <div class="card"><h3>📍 Dónde estoy y a dónde voy</h3><div class="box">${esc([v("u_c1"),v("u_c2")].filter(Boolean).join(" · ")||v("u_a"))||"<span class='empty'>Completa el paso U.</span>"}</div><div class="radar" style="max-width:320px;margin-top:10px">${radar()}</div><p class="read">${readTxt()}</p>
+ <h3>🎙 Mi presentación de 30 segundos</h3><div class="box">${pitchTxt()?esc(pitchTxt()):"<span class='empty'>Completa “Mi presentación de 30 segundos”.</span>"}</div>
+ <h3>💡 Mi porqué</h3><div class="box">${esc(v("t_porque"))||"<span class='empty'>Completa “Diseña tu año”.</span>"}</div>
+ <h3>✨ Lo que sé hacer (para mi CV)</h3><div class="box">${sk.length?sk.map(esc).join("<br>"):"<span class='empty'>Completa tu inventario de habilidades.</span>"}</div>
+ <h3>🧠 Lo que elijo creer</h3><div class="box">${cre.length?cre.map(esc).join("<br>"):"<span class='empty'>Completa “Resetea tu mentalidad”.</span>"}</div></div>
+ <div class="card">${[0,1,2].map(i=>metas()[i].q?`<h3>🚩 Hitos · ${esc(metaName(i))}</h3>${tbl("a_h"+i,["Hito","Fecha"])}`:"").join("")||`<h3>🚩 Mis hitos</h3><p class="empty">Aún no lo completas.</p>`}
+ <h3>🗓 Mi semana tipo</h3>${tbl("a_sem",["Día","Bloque","Tarea"],["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"])}
+ <h3>🔁 Mis hábitos profesionales</h3><div class="box">${hab.length?hab.map(esc).join("<br>"):"<span class='empty'>Elige tus hábitos.</span>"}</div>
+ <h3>🎁 Mis recompensas</h3>${tbl("a_premio",["Hito","Recompensa"])}
+ <h3>🛟 Mi plan B</h3><div class="box">${esc(v("a_planb"))||"<span class='empty'>Completa “Plan B”.</span>"}</div></div>
+ ${D.signOk&&v("nombre")?`<p style="text-align:center">Firmado: <span class="hand" style="font-size:34px;color:var(--tqd)">${esc(v("nombre"))}</span></p>`:""}
+ <div class="noprint btns"><button class="btn" id="printB">🖨 Imprimir o guardar en PDF</button><button class="btn ghost" id="copyB">📋 Copiar mi plan</button></div><p class="ok noprint" id="ok"></p></div>`}
+function planText(){const L=[],c=camSel();L.push("MI MEJOR AÑO PROFESIONAL – MI PLAN"+(v("nombre")?" · "+v("nombre"):""));
+ const m=metas().filter(x=>x.q);if(m.length){L.push("\n⭐ Mis metas");m.forEach((x,i)=>L.push(`${i+1}. ${x.q}${x.f?" – "+fmtD(x.f):""}${x.c?" (lo sabré cuando: "+x.c+")":""}`))}
+ if(c)L.push("\n🧭 Mi camino: "+c.n);if(D.u_horas)L.push("⏱ Horas por semana: "+D.u_horas);
+ if(pitchTxt())L.push("🎙 Mi presentación: "+pitchTxt());if(v("t_porque"))L.push("💡 Mi porqué: "+v("t_porque"));if(v("a_si"))L.push("⚡ Mi plan si… entonces…: "+v("a_si"));L.push("📍 Rueda: promedio "+avg().toFixed(1)+"/10 · área más baja: "+AREAS[low()]);
+ const add=(t,id,fx)=>{const r=(D[id]||[]).map((x,i)=>[fx?fx[i]:"",...(x||[])]).filter(x=>x.slice(1).some(y=>y&&String(y).trim()));if(r.length){L.push("\n"+t);r.forEach(x=>L.push("• "+x.filter(Boolean).map(y=>/^\d{4}-\d\d-\d\d$/.test(y)?fmtD(y):y).join(" – ")))}};
+ [0,1,2].forEach(i=>{if(metas()[i].q)add("🚩 Hitos · "+metaName(i),"a_h"+i)});
+ add("🗓 Semana tipo","a_sem",["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"]);
+ if((D.a_hab||[]).length){L.push("\n🔁 Hábitos");D.a_hab.forEach(h=>L.push("• "+h))}
+ add("🎁 Recompensas","a_premio");
+ if(v("a_planb"))L.push("\n🛟 Plan B: "+v("a_planb"));L.push("\nBasado en el método RUTA · "+BRAND);return L.join("\n")}
+function copyTxt(txt,okId){(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>$(okId).textContent="¡Copiado! Pégalo en tus notas, tu CV o WhatsApp.").catch(()=>{const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");$(okId).textContent="¡Copiado!"}catch(_){$(okId).textContent="No se pudo copiar automáticamente."}ta.remove()})}
+
+/* ---------- navegación ---------- */
+let cur=0;try{cur=Math.min(P.length-1,Math.max(0,parseInt(localStorage.getItem(KEY+"_p"))||0))}catch(e){}
+D.seen=D.seen||[];
+const SECS={i:"Inicio",R:"R · Reconoce",U:"U · Ubica",T:"T · Transforma",A:"A · Acciona y Avanza",C:"Cierre"};
+const firstOf=s=>P.findIndex(p=>p.sec===s);
+function draw(keep){
+ const p=P[cur];
+ if(!D.seen.includes(cur)){D.seen.push(cur);save()}
+ try{localStorage.setItem(KEY+"_p",cur)}catch(e){}
+ const isPort=cur===0;
+ $("page").innerHTML=`<div class="page">${p.blocks.map(blk).join("")}${isPort?"":`
+  <div class="navw noprint">${cur<P.length-1?`<p class="nx">Sigue: <b>${P[cur+1].title}</b></p>`:""}<div class="nav"><button class="pb prev" data-prev>← Anterior</button>${cur<P.length-1?`<button class="pb next" data-next>Siguiente →</button>`:`<button class="pb next" data-home>🏠 Inicio</button>`}</div></div>
+  <p class="pager">Página ${cur+1} de ${P.length} · ${SECS[p.sec]}</p><p class="foot">${BRAND}</p>`}</div>`;
+ const order=["R","U","T","A"],si=order.indexOf(p.sec),done=p.sec==="C";
+ $("road").innerHTML=order.map((l,i)=>`<button class="dot${done||i<si?" done":i===si?" now":""}" data-sec="${l}" aria-label="Ir al paso ${l}">${l}</button>${i<3?`<span class="seg${done||i<si?" done":""}"></span>`:""}`).join("")+'<span class="seg'+(done?" done":"")+'"></span><span aria-hidden="true" style="font-size:20px">⭐</span>';
+ $("progB").style.width=(cur/(P.length-1)*100)+"%";
+ refresh();
+ if(keep===undefined)window.scrollTo({top:0,behavior:"smooth"});else window.scrollTo(0,keep);
+}
+function go(n){cur=Math.max(0,Math.min(P.length-1,n));draw()}
+function toc(){
+ let h="",last="";P.forEach((p,i)=>{if(p.sec!==last){h+=`<h4>${SECS[p.sec]}</h4>`;last=p.sec}h+=`<button class="li${i===cur?" cur":""}${D.seen.includes(i)?" seen":""}" data-to="${i}"><i>${D.seen.includes(i)?"✓":""}</i>${p.title}</button>`});
+ $("toc").innerHTML=h;$("drawer").classList.add("on");
+}
+
+/* ---------- eventos ---------- */
+document.addEventListener("click",e=>{
+ const t=e.target.closest("button,[data-to]");if(!t)return;
+ if(t.matches("[data-next]"))return go(cur+1);
+ if(t.matches("[data-prev]"))return go(cur-1);
+ if(t.matches("[data-home]")||t.id==="homeB")return go(0);
+ if(t.dataset.sec)return go(firstOf(t.dataset.sec));
+ if(t.dataset.to){$("drawer").classList.remove("on");return go(+t.dataset.to)}
+ if(t.id==="menuB")return toc();
+ if(t.id==="closeD")return $("drawer").classList.remove("on");
+ if(t.dataset.add){const id=t.dataset.add,n=+t.dataset.n||3;D[id]=D[id]||[];while(D[id].length<n)D[id].push([]);D[id].push([]);save();return draw(scrollY)}
+ if(t.dataset.star!==undefined){D.cam[t.dataset.star]=+t.dataset.v;save();$("camBox").innerHTML=camHTML();return}
+ if(t.dataset.pick!==undefined){D.camSel=+t.dataset.pick;save();$("camBox").innerHTML=camHTML();return}
+ if(t.classList.contains("chip")){const g=t.parentElement,id=g.dataset.ch;if(g.dataset.multi==="1"){t.classList.toggle("on");D[id]=[...g.querySelectorAll(".chip.on")].map(x=>x.textContent)}else{g.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"));t.classList.add("on");D[id]=t.textContent}save();refresh();return}
+ if(t.dataset.mes){D.a_mesN=Math.max(1,(D.a_mesN||3)+(+t.dataset.mes));save();return draw(scrollY)}
+ if(t.id==="printB"){try{window.print()}catch(_){$("ok").textContent="Tu navegador no permitió imprimir: usa “Copiar mi plan”."}return}
+ if(t.id==="copyB")return copyTxt(planText(),"ok");
+ if(t.id==="copyCV"){const s=(D.r_skills||[]).map(i=>"• "+SKILLS[i][1]);if(!s.length){$("okCV").textContent="Primero marca lo que hiciste.";return}return copyTxt(s.join("\n"),"okCV")}
+});
+$("shade").onclick=()=>$("drawer").classList.remove("on");
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("drawer").classList.remove("on")});
+document.addEventListener("input",e=>{
+ const t=e.target;
+ if(t.dataset.k){D[t.dataset.k]=t.value;save();refresh();return}
+ if(t.dataset.rk){const id=t.dataset.rk,r=+t.dataset.r,c=+t.dataset.c;D[id]=D[id]||[];while(D[id].length<=r)D[id].push([]);D[id][r]=D[id][r]||[];D[id][r][c]=t.value;save();refresh();return}
+ if(t.dataset.w!==undefined){const i=+t.dataset.w;D.wheel[i]=+t.value;t.style.setProperty("--p",((t.value-1)/9*100)+"%");$("o"+i).textContent=t.value;$("radar").innerHTML=radar();$("read").innerHTML=readTxt();save();return}
+});
+document.addEventListener("change",e=>{
+ const t=e.target;
+ if(t.dataset.cb){const id=t.dataset.cb;D[id]=[...document.querySelectorAll(`[data-cb="${id}"]:checked`)].map(x=>x.value);save();return}
+ if(t.dataset.sk!==undefined){D.r_skills=[...document.querySelectorAll("[data-sk]:checked")].map(x=>+x.dataset.sk);save();cvUpd();return}
+ if(t.id==="signOk"){D.signOk=t.checked;save();signUpd();return}
+ if(t.tagName==="SELECT"&&t.dataset.rk){t.dispatchEvent(new Event("input",{bubbles:true}))}
+});
+draw();
+}
+</script>
+</body>
+</html>
